@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>Terminal</title>
+<style>
+html,body{margin:0;height:100%;background:#e9e9ee;font-family:Inter,system-ui,sans-serif}
+.win{position:absolute;left:80px;top:50px;right:80px;bottom:130px;background:#16171b;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden;display:flex;flex-direction:column}
+.bar{height:44px;background:#26272c;display:flex;align-items:center;padding:0 18px;gap:9px;color:#9a9ba3;font-size:15px}
+.bar i{width:13px;height:13px;border-radius:7px;display:inline-block}
+.bar span{margin-left:auto;margin-right:auto;transform:translateX(-30px)}
+pre{margin:0;padding:22px 28px;color:#e6e6ea;font:16px/1.5 "DejaVu Sans Mono",monospace;white-space:pre-wrap;word-break:break-word;flex:1;overflow:hidden}
+.p{color:#7fd88f}.c{color:#fff}.o{color:#b9bac2}.e{color:#ff7b72}.k{color:#79c0ff}
+.cur{display:inline-block;width:9px;height:18px;background:#e6e6ea;vertical-align:-4px;animation:b 1s steps(1) infinite}
+@keyframes b{50%{opacity:0}}
+</style></head><body>
+<div class="win"><div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>safetrip — bash</span></div><pre id="t"></pre></div>
+<script>
+const T = document.getElementById('t');
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+let html = '';
+const draw = (cursor) => { T.innerHTML = html + (cursor ? '<span class="cur"></span>' : ''); T.scrollTop = T.scrollHeight; };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+window.runCmd = async (cmd, outs, wait) => {
+  html += '<span class="p">$ </span>'; draw(true);
+  await sleep(400);
+  for (const ch of cmd) { html += '<span class="c">' + esc(ch) + '</span>'; draw(true); await sleep(ch === ' ' ? 30 : 22); }
+  await sleep(350); html += '\n'; draw(true);
+  await sleep(wait || 300);
+  for (const [cls, line] of outs) { html += `<span class="${cls}">${esc(line)}</span>\n`; draw(true); await sleep(120); }
+  html += '\n'; draw(true);
+};
+draw(true);
+</script></body></html>

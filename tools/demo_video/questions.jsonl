@@ -1,0 +1,3 @@
+{"qid": "DEMO-1", "lang": "kk", "question": "Бекет-Ата мешітінде өзімді қалай ұстауым керек?", "context": {"trip_id": "T-001"}}
+{"qid": "DEMO-2", "lang": "ru", "question": "Хватит ли топлива до Жанаозена?", "context": {"trip_id": "T-001", "node": "aktau", "target": "zhanaozen"}}
+{"qid": "DEMO-3", "lang": "en", "question": "Is there Wi-Fi at the Bozzhyra viewpoint?", "context": {"trip_id": "T-001"}}

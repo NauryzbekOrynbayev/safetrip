@@ -523,10 +523,14 @@ function renderPage(box, r) {
   }
   return false;
 }
+// the return time follows the trip until the user sets it by hand; returns true when it changed
 function ensureCheckin() {
-  if (SOS.checkin) return;
   const arr = S.result?.calc?.route?.arrive_at;
+  const key = `${S.trip?.trip_id || ""}|${arr || ""}`;
+  if (SOS.checkin && (SOS.checkinManual || SOS.checkinKey === key)) return false;
+  SOS.checkinKey = key;
   SOS.checkin = arr ? new Date(Date.parse(arr) + (8 + 5) * 3600e3).toISOString().slice(0, 14) + "00" : new Date(Date.now() + 13 * 3600e3).toISOString().slice(0, 14) + "00";
+  return true;
 }
 function leaveText(r) {
   const tr = S.trip; const v = tr.vehicle || {}; ensureCheckin();
@@ -546,7 +550,7 @@ function leaveText(r) {
 function renderLeave(box, r) {
   const txt = leaveText(r);
   box.append(h("div", { class: "leave", id: "leave-text" }, txt));
-  box.append(h("div", { class: "group", style: { marginTop: "14px" } }, dtRow(t("back_by"), SOS.checkin, (v) => { SOS.checkin = v; sosChanged(); renderPlan(); }, t("dt_note"))));
+  box.append(h("div", { class: "group", style: { marginTop: "14px" } }, dtRow(t("back_by"), SOS.checkin, (v) => { SOS.checkin = v; SOS.checkinManual = true; sosChanged(); renderPlan(); }, t("dt_note"))));
   box.append(h("div", { style: { marginTop: "14px" } }, h("button", { class: "btn", id: "leave-copy", onclick: () => copyText(txt, t("leave_copied")) }, ico("copy", 19, 2.2), t("leave_copy"))));
   box.append(h("p", { class: "caption" }, t("leave_note")));
 }
@@ -1161,7 +1165,7 @@ function autosize() { const q = $("#q"); q.style.height = "auto"; q.style.height
 const SOS = Object.assign({ node: "", manual: false, lat: "", lon: "", people: 4, water: 10, vehicle: "", text: "", checkin: "" }, PREVIEW ? {} : store.get("sos", {}));
 function renderSos() {
   const box = $("#pane-sos"); const keepFocus = document.activeElement?.id; box.innerHTML = "";
-  ensureCheckin();
+  if (ensureCheckin() && SOS.res) sosChanged();
   if (!SOS.node && !SOS.manual) { const rn = routeNodes(); SOS.node = rn[Math.min(1, rn.length - 1)] || ""; }
   const phone = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>';
   if (SOS.page === "sms") return renderSosForm(box, phone, keepFocus);
@@ -1223,7 +1227,7 @@ function renderSosForm(box, phone, keepFocus) {
   box.append(h("div", { class: "sec-h" }, h("h2", {}, t("what"))));
   box.append(h("div", { class: "chips wrap", style: { marginBottom: "10px" } }, t("quick").map((q, i) => h("button", { class: "chip", onclick: () => { SOS.text = LANG === "en" ? t("quick_txt")[i] : q; sosChanged(); } }, q))));
   box.append(h("div", { class: "group" }, h("div", { class: "row" }, h("textarea", { class: "field", id: "sos-text", rows: 2, placeholder: t("what_ph"), oninput: (e) => { SOS.text = e.target.value; sosChanged(true); } }, SOS.text)),
-    dtRow(t("back_by"), SOS.checkin, (v) => { SOS.checkin = v; sosChanged(); }, t("dt_note"))));
+    dtRow(t("back_by"), SOS.checkin, (v) => { SOS.checkin = v; SOS.checkinManual = true; sosChanged(); }, t("dt_note"))));
   if (keepFocus) { const el = document.getElementById(keepFocus); if (el) { el.focus(); if (el.setSelectionRange && el.value) el.setSelectionRange(el.value.length, el.value.length); } }
 }
 let sosT;
