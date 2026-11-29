@@ -584,6 +584,8 @@ function renderPlan() {
   nav.append(navRow("car", t("p_cond"), [t(String(v.drive || "").toUpperCase() === "2WD" ? "drive_2wd" : String(v.drive || "").toUpperCase() === "AWD" ? "drive_awd" : "drive_4wd"), tr.people ? t("pv_people")(tr.people) : null, w.temp_c != null ? `${num(w.temp_c)} °C` : null].filter(Boolean).join(" · "), "cond", "go-cond"));
   nav.append(navRow("doc", t("p_leave"), t("p_leave_sub"), "leave", "go-leave"));
   box.append(h("div", { class: "sec-h" }, h("h2", {}, t("more_h"))), nav);
+  // data date and "conditions may change" stay visible on the main screen (brief 3.1)
+  box.append(h("p", { class: "caption", id: "data-note" }, (r?.notes || {})[LANG] || "", " ", t("data_note")));
   box.scrollTop = keep;
 }
 function hero(r) {
