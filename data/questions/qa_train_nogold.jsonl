@@ -1,0 +1,78 @@
+{"qid": "Q-RU-001", "lang": "ru", "question": "Успею ли до заката?", "context": {"trip_id": "T-021", "node": "aktau", "target": "beket-ata", "now": "2027-04-18T07:00:00+05:00"}}
+{"qid": "Q-RU-002", "lang": "ru", "question": "Успеем доехать до темноты?", "context": {"trip_id": "T-023", "node": "zhanaozen", "target": "beket-ata", "now": "2026-11-11T14:30:00+05:00"}}
+{"qid": "Q-RU-003", "lang": "ru", "question": "uspeem do zakata?", "context": {"trip_id": "T-005", "node": "aktau", "target": "karagiye", "now": "2026-11-18T15:30:00+05:00"}}
+{"qid": "Q-RU-004", "lang": "ru", "question": "Мы будем на месте до захода солнца?", "context": {"trip_id": "T-057", "node": "karagiye", "target": "aktau", "now": "2026-11-17T16:10:00+05:00"}}
+{"qid": "Q-RU-006", "lang": "ru", "question": "Успеем до заката, если выедем прямо сейчас?", "context": {"trip_id": "T-052", "node": "beket-ata", "target": "bozzhyra-viewpoint", "now": "2027-07-23T18:00:00+05:00"}}
+{"qid": "Q-RU-007", "lang": "ru", "question": "Где ближайшая заправка?", "context": {"trip_id": "T-021", "node": "beket-ata"}}
+{"qid": "Q-RU-008", "lang": "ru", "question": "Где тут можно заправиться?", "context": {"trip_id": "T-027", "node": "bozzhyra-viewpoint"}}
+{"qid": "Q-RU-009", "lang": "ru", "question": "gde blizhaishaya zapravka?", "context": {"trip_id": "T-037", "node": "tuzbair"}}
+{"qid": "Q-RU-011", "lang": "ru", "question": "Бензин кончается, где ближайшая заправка?", "context": {"trip_id": "T-013", "node": "sherkala"}}
+{"qid": "Q-RU-012", "lang": "ru", "question": "Где ближайшая заправка?", "context": {"trip_id": "T-054", "node": "manata-canyon"}}
+{"qid": "Q-RU-013", "lang": "ru", "question": "Хватит ли бензина до места?", "context": {"trip_id": "T-021", "node": "aktau", "target": "beket-ata", "fuel_fraction": 0.5}}
+{"qid": "Q-RU-014", "lang": "ru", "question": "Доедем на остатке топлива?", "context": {"trip_id": "T-041", "node": "zhanaozen", "target": "karynzharyk"}}
+{"qid": "Q-RU-016", "lang": "ru", "question": "Как далеко от Жанаозена до Бозжыры?"}
+{"qid": "Q-RU-017", "lang": "ru", "question": "Сколько ехать отсюда до Тузбаира?", "context": {"node": "shetpe"}}
+{"qid": "Q-RU-018", "lang": "ru", "question": "Насколько опасна наша поездка?", "context": {"trip_id": "T-021"}}
+{"qid": "Q-RU-019", "lang": "ru", "question": "Какие риски на маршруте?", "context": {"trip_id": "T-027"}}
+{"qid": "Q-RU-023", "lang": "ru", "question": "Расскажи про Шеркалу"}
+{"qid": "Q-RU-026", "lang": "ru", "question": "chto takoe Bozzhyra?"}
+{"qid": "Q-RU-027", "lang": "ru", "question": "Какие правила посещения Бекет-Ата?"}
+{"qid": "Q-RU-028", "lang": "ru", "question": "Как себя вести в подземной мечети Шопан-Ата?"}
+{"qid": "Q-RU-030", "lang": "ru", "question": "Какие правила посещения Шеркалы?"}
+{"qid": "Q-RU-031", "lang": "ru", "question": "До скольки работает заправка Qazaq Oil в Шетпе?"}
+{"qid": "Q-RU-033", "lang": "ru", "question": "Какой номер скорой помощи?"}
+{"qid": "Q-RU-034", "lang": "ru", "question": "Дай телефон мечети Бекет-Ата"}
+{"qid": "Q-RU-037", "lang": "ru", "question": "Сколько стоит вход в Бекет-Ата?"}
+{"qid": "Q-RU-040", "lang": "ru", "question": "Какие правила в Бекет-Ата и есть ли там вай-фай?"}
+{"qid": "Q-KK-001", "lang": "kk", "question": "Күн батқанша үлгереміз бе?", "context": {"trip_id": "T-049", "node": "fort-shevchenko", "target": "tamshaly", "now": "2026-11-21T16:00:00+05:00"}}
+{"qid": "Q-KK-002", "lang": "kk", "question": "Қараңғы түскенше жетеміз бе?", "context": {"trip_id": "T-014", "node": "shetpe", "target": "sherkala", "now": "2026-11-18T16:20:00+05:00"}}
+{"qid": "Q-KK-003", "question": "Kun batqansha jetemiz be?", "context": {"trip_id": "T-027", "node": "zhanaozen", "target": "bozzhyra-viewpoint", "now": "2027-04-19T17:30:00+05:00"}}
+{"qid": "Q-KK-004", "lang": "kk", "question": "Күн батпай тұрып барамыз ба?", "context": {"trip_id": "T-041", "node": "onere-spring", "target": "karynzharyk", "now": "2027-04-10T16:00:00+05:00"}}
+{"qid": "Q-KK-006", "lang": "kk", "question": "Қазір шықсақ, күн батқанша жетеміз бе?", "context": {"trip_id": "T-066", "node": "ybykty-say", "target": "aktau", "now": "2026-11-20T16:00:00+05:00"}}
+{"qid": "Q-KK-007", "lang": "kk", "question": "Ең жақын жанармай құю бекеті қайда?", "context": {"trip_id": "T-041", "node": "onere-spring"}}
+{"qid": "Q-KK-008", "lang": "kk", "question": "Жақын жерде жанармай қайдан құямыз?", "context": {"trip_id": "T-047", "node": "saura-canyon"}}
+{"qid": "Q-KK-009", "lang": "kk", "question": "En zhaqyn zapravka qaida?", "context": {"trip_id": "T-044", "node": "kyzylkup"}}
+{"qid": "Q-KK-011", "lang": "kk", "question": "Бензин азайып қалды, жақын заправка қайда?", "context": {"trip_id": "T-018", "node": "sultan-epe"}}
+{"qid": "Q-KK-012", "lang": "kk", "question": "Ең жақын жанармай бекеті қайда?", "context": {"trip_id": "T-065", "node": "kyzylkup"}}
+{"qid": "Q-KK-013", "lang": "kk", "question": "Жанармай жетеді ме?", "context": {"trip_id": "T-027", "node": "aktau", "target": "bozzhyra-viewpoint", "fuel_fraction": 0.6}}
+{"qid": "Q-KK-014", "lang": "kk", "question": "Қалған жанармаймен жетеміз бе?", "context": {"trip_id": "T-038", "node": "aktau", "target": "beyneu", "fuel_fraction": 0.7}}
+{"qid": "Q-KK-016", "lang": "kk", "question": "Бейнеуден Бекет атаға дейін қанша км?"}
+{"qid": "Q-KK-017", "lang": "kk", "question": "Осы жерден Қарақияға дейін қанша шақырым?", "context": {"node": "zhetybai"}}
+{"qid": "Q-KK-018", "lang": "kk", "question": "Сапарымыз қаншалықты қауіпті?", "context": {"trip_id": "T-037"}}
+{"qid": "Q-KK-019", "lang": "kk", "question": "Маршрутта қандай қауіптер бар?", "context": {"trip_id": "T-054"}}
+{"qid": "Q-KK-023", "lang": "kk", "question": "Шопан ата ЮНЕСКО тізіміне енген бе?"}
+{"qid": "Q-KK-026", "lang": "kk", "question": "Sherkala turaly aitip berinizshi"}
+{"qid": "Q-KK-027", "lang": "kk", "question": "Бекет ата мешітіне келу ережелері қандай?"}
+{"qid": "Q-KK-028", "lang": "kk", "question": "Shopan atada qandai erezheler bar?"}
+{"qid": "Q-KK-030", "lang": "kk", "question": "Шеркалаға келу ережелері қандай?"}
+{"qid": "Q-KK-031", "lang": "kk", "question": "Бейнеудегі Qazaq Oil бекеті қашан ашық?"}
+{"qid": "Q-KK-033", "lang": "kk", "question": "Жедел жәрдемді қай нөмірмен шақырамыз?"}
+{"qid": "Q-KK-034", "lang": "kk", "question": "Шопан ата мешітінің телефон нөмірі қандай?"}
+{"qid": "Q-KK-037", "lang": "kk", "question": "Бекет атаға кіру бағасы қанша?"}
+{"qid": "Q-KK-040", "lang": "kk", "question": "Бекет атаның ережелері қандай және ол жерде Wi-Fi бар ма?"}
+{"qid": "Q-EN-001", "lang": "en", "question": "Will we make it before sunset?", "context": {"trip_id": "T-030", "node": "aktau", "target": "bozzhyra-viewpoint", "now": "2026-11-14T12:00:00+05:00"}}
+{"qid": "Q-EN-002", "lang": "en", "question": "Do we arrive before dark?", "context": {"trip_id": "T-045", "node": "zhanaozen", "target": "kyzylkup", "now": "2026-11-16T15:30:00+05:00"}}
+{"qid": "Q-EN-003", "lang": "en", "question": "will we get there befor sunset?", "context": {"trip_id": "T-013", "node": "aktau", "target": "sherkala", "now": "2026-09-07T08:00:00+05:00"}}
+{"qid": "Q-EN-004", "lang": "en", "question": "Is there enough daylight to reach the destination?", "context": {"trip_id": "T-063", "node": "torysh", "target": "taushyk", "now": "2026-11-10T16:00:00+05:00"}}
+{"qid": "Q-EN-006", "lang": "en", "question": "If we leave now, do we arrive before the sun sets?", "context": {"trip_id": "T-051", "node": "zhanaozen", "target": "tuzbair", "now": "2026-09-08T15:30:00+05:00"}}
+{"qid": "Q-EN-007", "lang": "en", "question": "Where is the nearest gas station?", "context": {"trip_id": "T-042", "node": "karynzharyk"}}
+{"qid": "Q-EN-008", "lang": "en", "question": "Nearest place to refuel?", "context": {"trip_id": "T-053", "node": "manata-canyon"}}
+{"qid": "Q-EN-009", "lang": "en", "question": "where is the nearst fuel staton?", "context": {"trip_id": "T-055", "node": "ybykty-say"}}
+{"qid": "Q-EN-011", "lang": "en", "question": "We are low on fuel, where is the closest filling station?", "context": {"trip_id": "T-025", "node": "senek"}}
+{"qid": "Q-EN-012", "lang": "en", "question": "Where is the nearest fuel station?", "context": {"trip_id": "T-008", "node": "museum-shevchenko"}}
+{"qid": "Q-EN-013", "lang": "en", "question": "Do we have enough fuel to get there?", "context": {"trip_id": "T-033", "node": "shetpe", "target": "tuzbair", "fuel_fraction": 0.25}}
+{"qid": "Q-EN-014", "lang": "en", "question": "Will our fuel last to the destination?", "context": {"trip_id": "T-050", "node": "beket-ata", "target": "bozzhyra-viewpoint", "fuel_fraction": 0.3}}
+{"qid": "Q-EN-016", "lang": "en", "question": "How many km from Kuryk to Zhetybai?"}
+{"qid": "Q-EN-017", "lang": "en", "question": "How far is Torysh from here?", "context": {"node": "shetpe"}}
+{"qid": "Q-EN-018", "lang": "en", "question": "How risky is our trip?", "context": {"trip_id": "T-041"}}
+{"qid": "Q-EN-019", "lang": "en", "question": "What are the hazards on this route?", "context": {"trip_id": "T-052"}}
+{"qid": "Q-EN-023", "lang": "en", "question": "Is Sultan-Epe a UNESCO site?"}
+{"qid": "Q-EN-026", "lang": "en", "question": "what is Fort-Shevchenko known for?"}
+{"qid": "Q-EN-027", "lang": "en", "question": "What are the visiting rules at Beket-Ata?"}
+{"qid": "Q-EN-028", "lang": "en", "question": "How should I behave at the Shopan-Ata mosque?"}
+{"qid": "Q-EN-030", "lang": "en", "question": "What are the rules for visiting Tuzbair?"}
+{"qid": "Q-EN-031", "lang": "en", "question": "What are the opening hours of the Silk Way hotel in Beyneu?"}
+{"qid": "Q-EN-033", "lang": "en", "question": "What number do I call in an emergency?"}
+{"qid": "Q-EN-034", "lang": "en", "question": "What is the phone number of the Sherkala site?"}
+{"qid": "Q-EN-037", "lang": "en", "question": "How much is a taxi from Aktau to Sherkala?"}
+{"qid": "Q-EN-040", "lang": "en", "question": "What are the rules at Beket-Ata, and how much does entry cost?"}

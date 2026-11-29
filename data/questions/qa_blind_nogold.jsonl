@@ -1,0 +1,45 @@
+{"qid": "Q-RU-B01", "question": "uspeem li my do zakata ili net", "context": {"trip_id": "T-030", "node": "aktau", "target": "bozzhyra-viewpoint", "now": "2026-11-14T12:00:00+05:00"}}
+{"qid": "Q-RU-B02", "question": "Слушай, а мы засветло доедем вообще?", "context": {"trip_id": "T-057", "node": "karagiye", "target": "aktau", "now": "2026-11-17T16:10:00+05:00"}}
+{"qid": "Q-RU-B03", "question": "blin benzin na nule, gde zapravitsya?", "context": {"trip_id": "T-018", "node": "sultan-epe"}}
+{"qid": "Q-RU-B04", "question": "Где ближ. заправка, а то лампочка горит", "context": {"trip_id": "T-037", "node": "tuzbair"}}
+{"qid": "Q-RU-B05", "question": "Нам хватит топлива доехать или надо заправляться?", "context": {"trip_id": "T-038", "node": "aktau", "target": "beyneu", "fuel_fraction": 0.7}}
+{"qid": "Q-RU-B06", "question": "hvatit benzina do mesta?", "context": {"trip_id": "T-021", "node": "aktau", "target": "beket-ata", "fuel_fraction": 0.5}}
+{"qid": "Q-RU-B07", "question": "skolko km ot Aktau do Beket-Ata?"}
+{"qid": "Q-RU-B08", "question": "Короче, ехать нам или лучше не надо? Что опасного?", "context": {"trip_id": "T-043"}}
+{"qid": "Q-RU-B09", "question": "что за место Шакпак-ата?"}
+{"qid": "Q-RU-B10", "question": "Как одеться в Шакпак-Ата? Шорты можно?"}
+{"qid": "Q-RU-B11", "question": "Beket-ata kto eto takoi"}
+{"qid": "Q-RU-B12", "question": "куда звонить если машина сломалась в степи и нет связи"}
+{"qid": "Q-RU-B13", "question": "Сколько стоит бензин АИ-92 в Жанаозене?"}
+{"qid": "Q-RU-B14", "question": "Расскажи про Чарынский каньон"}
+{"qid": "Q-RU-B15", "question": "Какие правила посещения Торыша?"}
+{"qid": "Q-KK-B01", "question": "Kun batqanga deyin baryp ulgeremiz be?", "context": {"trip_id": "T-014", "node": "shetpe", "target": "sherkala", "now": "2026-11-18T16:20:00+05:00"}}
+{"qid": "Q-KK-B02", "question": "Күн батқанша жетеміз бе, әлде қараңғыда ба?", "context": {"trip_id": "T-063", "node": "torysh", "target": "taushyk", "now": "2026-11-10T16:00:00+05:00"}}
+{"qid": "Q-KK-B03", "question": "Жақын маңда бензин құятын жер бар ма?", "context": {"trip_id": "T-050", "node": "shopan-ata"}}
+{"qid": "Q-KK-B04", "question": "zapravka qai jerde eng zhaqyn?", "context": {"trip_id": "T-047", "node": "saura-canyon"}}
+{"qid": "Q-KK-B05", "question": "Бакта қалғаны жетеді ме баратын жерге?", "context": {"trip_id": "T-050", "node": "beket-ata", "target": "bozzhyra-viewpoint", "fuel_fraction": 0.3}}
+{"qid": "Q-KK-B06", "question": "Zhanarmai zhetedi me?", "context": {"trip_id": "T-041", "node": "zhanaozen", "target": "karynzharyk"}}
+{"qid": "Q-KK-B07", "question": "Жаңаөзеннен Тұзбайырға дейін неше километр?"}
+{"qid": "Q-KK-B08", "question": "Бұл жолға шығу қауіпсіз бе?", "context": {"trip_id": "T-011"}}
+{"qid": "Q-KK-B09", "question": "Шақпақ ата мешітінде қандай тәртіп сақтау керек?"}
+{"qid": "Q-KK-B10", "question": "Bozzhyra degen ne, aityp beriniz"}
+{"qid": "Q-KK-B11", "question": "Шопан ата деген не, расскажи пожалуйста"}
+{"qid": "Q-KK-B12", "question": "Төтенше жағдайда қай нөмірге хабарласамыз?"}
+{"qid": "Q-KK-B13", "question": "Ертең Ақтауда жаңбыр бола ма?"}
+{"qid": "Q-KK-B14", "question": "Сауран қаласы туралы айтып бер"}
+{"qid": "Q-KK-B15", "question": "Bozzhyrada wifi bar ma?"}
+{"qid": "Q-EN-B01", "question": "r we gonna make it b4 sunset??", "context": {"trip_id": "T-021", "node": "aktau", "target": "beket-ata", "now": "2027-04-18T07:00:00+05:00"}}
+{"qid": "Q-EN-B02", "question": "Will it already be dark when we arrive?", "context": {"trip_id": "T-041", "node": "onere-spring", "target": "karynzharyk", "now": "2027-04-10T16:00:00+05:00"}}
+{"qid": "Q-EN-B03", "question": "gas station nearby?", "context": {"trip_id": "T-053", "node": "manata-canyon"}}
+{"qid": "Q-EN-B04", "question": "Where can I fill up the tank closest to us?", "context": {"trip_id": "T-013", "node": "sherkala"}}
+{"qid": "Q-EN-B05", "question": "is our fuel enough to reach the destination or do we need to refuel?", "context": {"trip_id": "T-033", "node": "shetpe", "target": "tuzbair", "fuel_fraction": 0.25}}
+{"qid": "Q-EN-B06", "question": "enuf gas to get there?", "context": {"trip_id": "T-027", "node": "aktau", "target": "bozzhyra-viewpoint", "fuel_fraction": 0.6}}
+{"qid": "Q-EN-B07", "question": "distance aktau to shetpe in km"}
+{"qid": "Q-EN-B08", "question": "should we even go? whats dangerous about this trip", "context": {"trip_id": "T-033"}}
+{"qid": "Q-EN-B09", "question": "whats the dress code at shakpak ata"}
+{"qid": "Q-EN-B10", "question": "tell me smth about Torysh valley of balls"}
+{"qid": "Q-EN-B11", "question": "Who is Beket Ata and why do people go there?"}
+{"qid": "Q-EN-B12", "question": "emergency number in kazakhstan?"}
+{"qid": "Q-EN-B13", "question": "how much does a guided jeep tour to Bozzhyra cost?"}
+{"qid": "Q-EN-B14", "question": "tell me about Burabay national park"}
+{"qid": "Q-EN-B15", "question": "What are the opening hours of the Karagiye viewpoint?"}

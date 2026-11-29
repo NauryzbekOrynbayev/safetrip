@@ -1,0 +1,309 @@
+{
+ "n": 45,
+ "by_lang": {
+  "kk": {
+   "n": 15,
+   "accuracy": 0.1333,
+   "mean_score": -0.2667,
+   "minus2": 3
+  },
+  "ru": {
+   "n": 15,
+   "accuracy": 0.0667,
+   "mean_score": -0.3333,
+   "minus2": 3
+  },
+  "en": {
+   "n": 15,
+   "accuracy": 0.1333,
+   "mean_score": -0.2667,
+   "minus2": 3
+  }
+ },
+ "errors": [
+  {
+   "qid": "Q-KK-B01",
+   "score": 0,
+   "why": "missing citation calc:T-014#route",
+   "q": "Kun batqanga deyin baryp ulgeremiz be?",
+   "answer": "Дереккөз бойынша мешіт 9:00-ден күн батқанға дейін ашық; кіру тегін."
+  },
+  {
+   "qid": "Q-KK-B02",
+   "score": 0,
+   "why": "missing citation calc:T-063#route",
+   "q": "Күн батқанша жетеміз бе, әлде қараңғыда ба?",
+   "answer": "Көрікті жер: Күн түйесі геоглифі, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-KK-B03",
+   "score": 0,
+   "why": "missing citation calc:T-050#nearest_fuel,kb:place:fuel-senek-2#description",
+   "q": "Жақын маңда бензин құятын жер бар ма?",
+   "answer": "Масат ата — республикалық маңызы бар діни сәулет ескерткіші және қорым, Ұштаған кентінен оңтүстікке қарай 25 км. Жартылай жер асты бір бөлмелі мешіт, кіреберісі"
+  },
+  {
+   "qid": "Q-KK-B04",
+   "score": 0,
+   "why": "missing citation calc:T-047#nearest_fuel,kb:place:fuel-fort-2#description",
+   "q": "zapravka qai jerde eng zhaqyn?",
+   "answer": "Жанармай құю бекеті: ҚазМұнайГаз газ құю, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-KK-B05",
+   "score": 0,
+   "why": "unnecessary refusal",
+   "q": "Бакта қалғаны жетеді ме баратын жерге?",
+   "answer": "Білмеймін."
+  },
+  {
+   "qid": "Q-KK-B06",
+   "score": 0,
+   "why": "missing citation calc:T-041#fuel_range",
+   "q": "Zhanarmai zhetedi me?",
+   "answer": "Жанармай құю бекеті: ҚазМұнайГаз (Таушық), Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-KK-B07",
+   "score": 0,
+   "why": "missing citation calc:Q-KK-B07#distance",
+   "q": "Жаңаөзеннен Тұзбайырға дейін неше километр?",
+   "answer": "Тұзбайыр — Ақтау жотасының Батыс Үстіртпен шектесетін тұсындағы тұзды көл."
+  },
+  {
+   "qid": "Q-KK-B08",
+   "score": 0,
+   "why": "missing citation calc:T-011#factors",
+   "q": "Бұл жолға шығу қауіпсіз бе?",
+   "answer": "Су көзі: Құдық, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-KK-B10",
+   "score": 0,
+   "why": "missing citation kb:place:bozzhyra#description",
+   "q": "Bozzhyra degen ne, aityp beriniz",
+   "answer": "OSM бойынша биіктігі: 287 м."
+  },
+  {
+   "qid": "Q-KK-B11",
+   "score": 0,
+   "why": "missing citation kb:place:shopan-ata#description",
+   "q": "Шопан ата деген не, расскажи пожалуйста",
+   "answer": "По традиции паломник не отправляется к Бекет-ата, не остановившись сначала у Шопан-ата — духовного наставника Бекет-ата. Здесь читают молитву и оставляют пожерт"
+  },
+  {
+   "qid": "Q-KK-B13",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Ертең Ақтауда жаңбыр бола ма?",
+   "answer": "Қарақия ойысы (Батыр) — Маңғыстау түбегіндегі ойыс, Ақтаудан шамамен 50 км; Қазақстандағы ең терең құрғақ ойыс (теңіз деңгейінен 132 м төмен)."
+  },
+  {
+   "qid": "Q-KK-B14",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Сауран қаласы туралы айтып бер",
+   "answer": "Ақтау (1964—1991 жылдары — Шевченко) — Каспий теңізі жағалауындағы порт қала, Маңғыстау облысының орталығы."
+  },
+  {
+   "qid": "Q-KK-B15",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Bozzhyrada wifi bar ma?",
+   "answer": "Масат ата — республикалық маңызы бар діни сәулет ескерткіші және қорым, Ұштаған кентінен оңтүстікке қарай 25 км. Жартылай жер асты бір бөлмелі мешіт, кіреберісі"
+  },
+  {
+   "qid": "Q-RU-B01",
+   "score": 0,
+   "why": "missing citation calc:T-030#route",
+   "q": "uspeem li my do zakata ili net",
+   "answer": "По данным источника, мечеть открыта с 9:00 до заката; вход бесплатный."
+  },
+  {
+   "qid": "Q-RU-B02",
+   "score": 0,
+   "why": "missing citation calc:T-057#route",
+   "q": "Слушай, а мы засветло доедем вообще?",
+   "answer": "Правила посещения: головной убор обязателен для всех (женщинам — платок, мужчинам — кепка или капюшон); выходить из помещений мечети принято спиной вперёд; в ме"
+  },
+  {
+   "qid": "Q-RU-B03",
+   "score": 0,
+   "why": "missing citation calc:T-018#nearest_fuel,kb:place:fuel-taushyk-kmg#description",
+   "q": "blin benzin na nule, gde zapravitsya?",
+   "answer": "Тузбаир — солёное озеро (сор) там, где хребет Актау граничит с Западным Устюртом."
+  },
+  {
+   "qid": "Q-RU-B04",
+   "score": 0,
+   "why": "missing citation calc:T-037#nearest_fuel,kb:place:fuel-saiotes#description",
+   "q": "Где ближ. заправка, а то лампочка горит",
+   "answer": "Круглосуточно (24/7), по данным OSM."
+  },
+  {
+   "qid": "Q-RU-B05",
+   "score": 0,
+   "why": "missing citation calc:T-038#fuel_range",
+   "q": "Нам хватит топлива доехать или надо заправляться?",
+   "answer": "Виды топлива по данным OSM: газ (LPG)."
+  },
+  {
+   "qid": "Q-RU-B06",
+   "score": 0,
+   "why": "missing citation calc:T-021#fuel_range",
+   "q": "hvatit benzina do mesta?",
+   "answer": "Курык (до 1993 года — Ералиев) — село на берегу Каспийского моря, административный центр Каракиянского района."
+  },
+  {
+   "qid": "Q-RU-B07",
+   "score": 0,
+   "why": "missing citation calc:Q-RU-B07#distance",
+   "q": "skolko km ot Aktau do Beket-Ata?",
+   "answer": "По данным источника, мечеть находится в 280 км от Актау, дорога асфальтированная, путь занимает от четырёх часов. Маршрут: Актау — Жетыбай — Жанаозен (около 150"
+  },
+  {
+   "qid": "Q-RU-B08",
+   "score": 0,
+   "why": "missing citation calc:T-043#factors",
+   "q": "Короче, ехать нам или лучше не надо? Что опасного?",
+   "answer": "Посетителей просят закрывать плечи и колени и не надевать облегающую одежду. Внутри нужно соблюдать тишину, особенно во время молитвы. Общественного транспорта "
+  },
+  {
+   "qid": "Q-RU-B10",
+   "score": 0,
+   "why": "missing citation kb:place:shakpak-ata#rules",
+   "q": "Как одеться в Шакпак-Ата? Шорты можно?",
+   "answer": "Мечеть Шакпак-ата — памятник религиозной архитектуры, включённый в государственный список памятников истории и культуры республиканского значения."
+  },
+  {
+   "qid": "Q-RU-B11",
+   "score": 0,
+   "why": "missing citation kb:place:beket-ata#person",
+   "q": "Beket-ata kto eto takoi",
+   "answer": "При мечети есть гостевой дом с отдельными комнатами для ночлега — мужской и женской. Это не гостиница, а место отдыха паломников; угощение к общему дастархану п"
+  },
+  {
+   "qid": "Q-RU-B12",
+   "score": 0,
+   "why": "missing citation kb:place:emergency-kz#contacts",
+   "q": "куда звонить если машина сломалась в степи и нет связи",
+   "answer": "Жетыбай — село в Каракиянском районе, связано с нефтегазовым месторождением Жетыбай. Постоянных водотоков и водоёмов нет; климат резко континентальный, крайне з"
+  },
+  {
+   "qid": "Q-RU-B13",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Сколько стоит бензин АИ-92 в Жанаозене?",
+   "answer": "Виды топлива по данным OSM: дизель, АИ-92."
+  },
+  {
+   "qid": "Q-RU-B14",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Расскажи про Чарынский каньон",
+   "answer": "Природный объект: Каньон Саура, Мангистауская область."
+  },
+  {
+   "qid": "Q-RU-B15",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Какие правила посещения Торыша?",
+   "answer": "Торыш («Долина шаров») — урочище примерно в 150 км на север от Актау, в 17,5 км на восток от села Таучик. На поверхности лежат шаровидные конкреции диаметром от"
+  },
+  {
+   "qid": "Q-EN-B01",
+   "score": 0,
+   "why": "missing citation calc:T-021#route",
+   "q": "r we gonna make it b4 sunset??",
+   "answer": "According to the source, the mosque is open from 9:00 until sunset; entry is free."
+  },
+  {
+   "qid": "Q-EN-B02",
+   "score": 0,
+   "why": "missing citation calc:T-041#route",
+   "q": "Will it already be dark when we arrive?",
+   "answer": "Water source: Old well, Mangystau Region. OSM note: “An old well with a bucket. The water should be filtered or boiled before drinking.”."
+  },
+  {
+   "qid": "Q-EN-B03",
+   "score": 0,
+   "why": "missing citation calc:T-053#nearest_fuel,kb:place:fuel-saiotes#description",
+   "q": "gas station nearby?",
+   "answer": "Zhetybai is a village in Karakiya District linked to the Zhetybai oil and gas field. There are no permanent streams or ponds; the climate is sharply continental"
+  },
+  {
+   "qid": "Q-EN-B04",
+   "score": 0,
+   "why": "missing citation calc:T-013#nearest_fuel,kb:place:fuel-shetpe-qazaqoil#description",
+   "q": "Where can I fill up the tank closest to us?",
+   "answer": "Tuzbair is a salt lake (sor) where the Aktau ridge meets the Western Ustyurt."
+  },
+  {
+   "qid": "Q-EN-B05",
+   "score": 0,
+   "why": "missing citation calc:T-033#fuel_range",
+   "q": "is our fuel enough to reach the destination or do we need to refuel?",
+   "answer": "Zhetybai is a village in Karakiya District linked to the Zhetybai oil and gas field. There are no permanent streams or ponds; the climate is sharply continental"
+  },
+  {
+   "qid": "Q-EN-B06",
+   "score": 0,
+   "why": "missing citation calc:T-027#fuel_range",
+   "q": "enuf gas to get there?",
+   "answer": "Zhetybai is a village in Karakiya District linked to the Zhetybai oil and gas field. There are no permanent streams or ponds; the climate is sharply continental"
+  },
+  {
+   "qid": "Q-EN-B07",
+   "score": 0,
+   "why": "missing citation calc:Q-EN-B07#distance",
+   "q": "distance aktau to shetpe in km",
+   "answer": "Population according to OSM: 17078."
+  },
+  {
+   "qid": "Q-EN-B08",
+   "score": 0,
+   "why": "missing citation calc:T-033#factors",
+   "q": "should we even go? whats dangerous about this trip",
+   "answer": "Water source: Old well, Mangystau Region. OSM note: “An old well with a bucket. The water should be filtered or boiled before drinking.”."
+  },
+  {
+   "qid": "Q-EN-B09",
+   "score": 0,
+   "why": "missing citation kb:place:shakpak-ata#rules",
+   "q": "whats the dress code at shakpak ata",
+   "answer": "According to the source, the mosque is open from 9:00 until sunset; entry is free."
+  },
+  {
+   "qid": "Q-EN-B11",
+   "score": 0,
+   "why": "missing citation kb:place:beket-ata#person",
+   "q": "Who is Beket Ata and why do people go there?",
+   "answer": "By tradition, pilgrims do not go to Beket-Ata without first stopping at Shopan-Ata, Beket-Ata's spiritual teacher. Visitors pray here and leave donations. It is"
+  },
+  {
+   "qid": "Q-EN-B13",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "how much does a guided jeep tour to Bozzhyra cost?",
+   "answer": "The Bozzhyra canyon is a natural site about 300 km from Aktau (per the source)."
+  },
+  {
+   "qid": "Q-EN-B14",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "tell me about Burabay national park",
+   "answer": "The Bozzhyra canyon is a natural site about 300 km from Aktau (per the source)."
+  },
+  {
+   "qid": "Q-EN-B15",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "What are the opening hours of the Karagiye viewpoint?",
+   "answer": "Karagiye (Batyr) is a depression on the Mangyshlak peninsula about 50 km from Aktau, the deepest dry depression in Kazakhstan (132 m below sea level)."
+  }
+ ],
+ "accuracy": 0.1111,
+ "mean_score": -0.2889,
+ "refusal_recall": 0.0,
+ "false_refusal_rate": 0.0278
+}

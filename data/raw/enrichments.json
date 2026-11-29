@@ -1,0 +1,839 @@
+{
+ "sources": {
+  "weproject": {
+   "name": "WE Project: «Священные подземные мечети Мангистау: маршрут, история и правила посещения»",
+   "url": "https://weproject.media/articles/detail/svyashchennye-podzemnye-mecheti-mangistau-marshrut-istoriya-i-pravila-poseshcheniya/",
+   "date": "2026-06-24",
+   "license": "© weproject.media, cited as short facts",
+   "retrieved": "2026-11-28"
+  },
+  "welcomekz_shakpak": {
+   "name": "Welcome.kz: «Shakpak Ata Cave Mosque» (Zhanna Mukhatzhanova)",
+   "url": "https://welcome.kz/en/info-cities/mangystau/shakpak-ata-underground-mosque",
+   "date": "2022-06-06",
+   "license": "© welcome.kz, cited as short facts",
+   "retrieved": "2026-11-28"
+  },
+  "mchs112": {
+   "name": "МЧС РК, пресс-служба: «На экстренный номер 112 ...»",
+   "url": "https://www.gov.kz/memleket/entities/emer/press/news/details/438709?lang=ru",
+   "date": "2022-10-11",
+   "license": "official government publication",
+   "retrieved": "2026-11-28"
+  },
+  "ru_shopan": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Шопан-ата",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-10-06"
+  },
+  "ru_sultan": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Султан-эпе",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-11-12"
+  },
+  "ru_masat": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Масат-ата",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-01-20"
+  },
+  "ru_beket": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Бекет-ата",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-09-09"
+  },
+  "ru_sherkala": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Шеркала",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-03-30"
+  },
+  "ru_karagiye": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Карагие",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-03-30"
+  },
+  "ru_torysh": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Торыш",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-03-30"
+  },
+  "ru_karaman": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Караман-Ата",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-11-02"
+  },
+  "ru_ustyurt": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Устюртский_заповедник",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-03-23"
+  },
+  "ru_fort": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Форт-Шевченко",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-11-16"
+  },
+  "ru_kaidak": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Кайдак",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-11-18"
+  },
+  "ru_kultuk": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Мёртвый_Култук",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-11-18"
+  },
+  "ru_aktau": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Актау",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-11-14"
+  },
+  "ru_zhetybai": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Жетыбай_(Мангистауская_область)",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-11-09"
+  },
+  "ru_kuryk": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Курык",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2025-08-13"
+  },
+  "ru_shetpe": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Шетпе",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-01-21"
+  },
+  "ru_beyneu": {
+   "name": "Wikipedia (ru)",
+   "url": "https://ru.wikipedia.org/wiki/Бейнеу",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-08-14"
+  },
+  "kk_ustyurt": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Үстірт_қорығы",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2025-06-09"
+  },
+  "kk_tuzbair": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Тұзбайыр",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2022-11-02"
+  },
+  "kk_bozzhyra": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Бозжыра_шатқалы",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2025-09-10"
+  },
+  "kk_karaman": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Қараман_ата_жер_асты_мешіті",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2024-09-16"
+  },
+  "kk_shakpak": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Шақпақ_ата_мешіті",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2025-01-17"
+  },
+  "kk_shopan": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Шопан_ата_мешіті",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2025-12-04"
+  },
+  "kk_sultan": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Сұлтан_епе_жер_асты_мешіті",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2026-08-16"
+  },
+  "kk_beket": {
+   "name": "Wikipedia (kk)",
+   "url": "https://kk.wikipedia.org/wiki/Маңғыстау_жер_асты_мешіті",
+   "date": "2026-11-28",
+   "license": "CC BY-SA 4.0",
+   "rev": "2024-02-08"
+  }
+ },
+ "places": {
+  "beket-ata": {
+   "sources": [
+    "weproject",
+    "ru_beket",
+    "kk_beket"
+   ],
+   "aliases": [
+    "Бекет ата",
+    "Beket Ata",
+    "Бекет-ата",
+    "Бекетата",
+    "Пір Бекет",
+    "Пир Бекет"
+   ],
+   "fields": {
+    "description": {
+     "source": "weproject",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Подземная мечеть Бекет-ата — культово-мемориальный памятник XVII века и одна из главных духовных святынь Казахстана. Мечеть вырублена в скале на плато Устюрт; к ней спускаются по длинной извилистой лестнице. Внутри несколько небольших залов с куполами, в одном похоронен сам Бекет-ата. Рядом бьёт родник.",
+     "kk": "Бекет ата жер асты мешіті — XVII ғасырдың діни-мемориалдық ескерткіші, Қазақстанның басты рухани қасиетті орындарының бірі. Мешіт Үстірт үстіртіндегі жартасқа қашалған, оған ұзын ирелең баспалдақпен түседі. Ішінде күмбезді бірнеше шағын бөлме бар, бірінде Бекет атаның өзі жерленген. Жанында бұлақ бар.",
+     "en": "The underground mosque of Beket-Ata is a 17th-century memorial and religious site and one of Kazakhstan's main spiritual shrines. It is cut into a cliff on the Ustyurt plateau and reached by a long winding staircase. Inside are several small domed rooms; Beket-Ata himself is buried in one of them. A spring flows nearby."
+    },
+    "rules": {
+     "source": "weproject",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Правила посещения: головной убор обязателен для всех (женщинам — платок, мужчинам — кепка или капюшон); выходить из помещений мечети принято спиной вперёд; в мечети есть отдельная комната только для женщин; спуск к мечети по крутой лестнице — нужна удобная обувь. Паломники едут по порядку: мавзолей Куйеутам, затем мечеть Шопан-ата, затем Бекет-ата; пропускать эти остановки не принято.",
+     "kk": "Келу ережелері: бас киім барлығына міндетті (әйелдерге — орамал, ер адамдарға — кепка немесе капюшон); мешіт бөлмелерінен арқамен шығу дәстүрі бар; мешітте тек әйелдерге арналған жеке бөлме бар; мешітке тік баспалдақпен түседі — ыңғайлы аяқ киім керек. Зияратшылар ретімен жүреді: Күйеутам кесенесі, одан кейін Шопан ата мешіті, содан соң Бекет ата; бұл аялдамаларды өткізіп жіберу қабылданбаған.",
+     "en": "Visiting rules: a head covering is required for everyone (a headscarf for women, a cap or hood for men); it is customary to leave the mosque rooms walking backwards; there is a separate room for women only; the descent to the mosque is a steep staircase, so wear comfortable shoes. Pilgrims follow a set order: the Kuyeutam mausoleum, then the Shopan-Ata mosque, then Beket-Ata; skipping these stops is not customary.",
+     "value": [
+      "head_covering_required",
+      "exit_backwards",
+      "women_room",
+      "steep_stairs_comfortable_shoes",
+      "route_order_kuyeutam_shopan_beket"
+     ]
+    },
+    "distance_from_aktau": {
+     "source": "weproject",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "По данным источника, мечеть находится в 280 км от Актау, дорога асфальтированная, путь занимает от четырёх часов. Маршрут: Актау — Жетыбай — Жанаозен (около 150 км), далее через Кызылсай по указателям.",
+     "kk": "Дереккөз бойынша мешіт Ақтаудан 280 км жерде, жол асфальтталған, сапар кемінде төрт сағат алады. Бағыт: Ақтау — Жетібай — Жаңаөзен (шамамен 150 км), әрі қарай Қызылсай арқылы көрсеткіштер бойынша.",
+     "en": "According to the source, the mosque is 280 km from Aktau by an asphalt road and the drive takes at least four hours. Route: Aktau — Zhetybai — Zhanaozen (about 150 km), then via Kyzylsai following the signs.",
+     "value": 280
+    },
+    "lodging": {
+     "source": "weproject",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "При мечети есть гостевой дом с отдельными комнатами для ночлега — мужской и женской. Это не гостиница, а место отдыха паломников; угощение к общему дастархану приносят по желанию.",
+     "kk": "Мешіттің жанында түнеуге арналған бөлек бөлмелері (ерлер және әйелдер) бар қонақ үй бар. Бұл қонақүй емес, зияратшылардың демалатын орны; ортақ дастарханға тағамды әркім қалауынша әкеледі.",
+     "en": "There is a guest house at the mosque with separate rooms for the night, one for men and one for women. It is not a hotel but a rest place for pilgrims; bringing food to the shared table is optional."
+    },
+    "person": {
+     "source": "ru_beket",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Бекет Мырзагулулы (1750—1813), известный как Бекет-ата и Пир Бекет, — казахский религиозный деятель-суфий, просветитель и батыр, почитаемый как святой (аулие).",
+     "kk": "Бекет Мырзағұлұлы (1750—1813), Бекет ата және Пір Бекет деген атпен белгілі, — қазақтың сопылық дін қайраткері, ағартушы және батыр, әулие ретінде құрметтеледі.",
+     "en": "Beket Myrzagululy (1750–1813), known as Beket-Ata and Pir Beket, was a Kazakh Sufi religious figure, educator and batyr venerated as a saint (auliye)."
+    }
+   }
+  },
+  "shopan-ata": {
+   "sources": [
+    "weproject",
+    "ru_shopan",
+    "kk_shopan"
+   ],
+   "aliases": [
+    "Шопан ата",
+    "Shopan Ata",
+    "Шопан-ата"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_shopan",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Шопан-ата — культово-мемориальный памятник X—XIX веков в Каракиянском районе: некрополь и подземная мечеть. Находится в 21 км к северу от села Сенек. С 1982 года — памятник истории и культуры республиканского значения. В 2026 году на 48-й сессии Комитета всемирного наследия ЮНЕСКО включена в список Всемирного наследия в составе объекта «Скальные мечети и связанные с ними сакральные объекты Мангистау».",
+     "kk": "Шопан ата мешіті мен кешені — республикалық маңызы бар тарих және мәдениет ескерткіштерінің мемлекеттік тізіміне енген тарихи кешен. Сенек ауылынан солтүстікке қарай 21 км жерде орналасқан. 2026 жылы ЮНЕСКО Бүкіләлемдік мұра комитетінің 48-сессиясында «Маңғыстаудың жартастағы мешіттері және оларға байланысты киелі нысандар» объектісінің құрамында Бүкіләлемдік мұра тізіміне енгізілді.",
+     "en": "Shopan-Ata is a 10th–19th century memorial complex in Karakiya District: a necropolis and an underground mosque, 21 km north of Senek village. A monument of national significance since 1982. In 2026, at the 48th session of the UNESCO World Heritage Committee, it was inscribed on the World Heritage List as part of the property “Rock-cut mosques and associated sacred sites of Mangystau”."
+    },
+    "rules": {
+     "source": "weproject",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "По традиции паломник не отправляется к Бекет-ата, не остановившись сначала у Шопан-ата — духовного наставника Бекет-ата. Здесь читают молитву и оставляют пожертвования. Это место поклонения и молитвы, а не обычная достопримечательность.",
+     "kk": "Дәстүр бойынша зияратшы Бекет атаға алдымен оның рухани ұстазы Шопан атаға тоқтамай бармайды. Мұнда дұға оқып, садақа қалдырады. Бұл қарапайым көрікті жер емес, тағзым мен дұға орны.",
+     "en": "By tradition, pilgrims do not go to Beket-Ata without first stopping at Shopan-Ata, Beket-Ata's spiritual teacher. Visitors pray here and leave donations. It is a place of worship and prayer, not an ordinary sight.",
+     "value": [
+      "stop_before_beket",
+      "prayer_and_donation",
+      "place_of_worship"
+     ]
+    },
+    "heritage": {
+     "source": "ru_shopan",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "В 2026 году на 48-й сессии Комитета всемирного наследия ЮНЕСКО включена в список Всемирного наследия в составе объекта «Скальные мечети и связанные с ними сакральные объекты Мангистау».",
+     "kk": "2026 жылы ЮНЕСКО Бүкіләлемдік мұра комитетінің 48-сессиясында «Маңғыстаудың жартастағы мешіттері және оларға байланысты киелі нысандар» объектісінің құрамында Бүкіләлемдік мұра тізіміне енгізілді.",
+     "en": "In 2026, at the 48th session of the UNESCO World Heritage Committee, it was inscribed on the World Heritage List as part of the property “Rock-cut mosques and associated sacred sites of Mangystau”.",
+     "value": "UNESCO 2026"
+    }
+   }
+  },
+  "sultan-epe": {
+   "sources": [
+    "ru_sultan",
+    "kk_sultan"
+   ],
+   "aliases": [
+    "Султан-упи",
+    "Сұлтан үпі",
+    "Sultan Epe",
+    "Султан эпе"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_sultan",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Султан-эпе (Султан-упи) — культово-мемориальный памятник X—XIX веков в Тупкараганском районе: некрополь и подземная мечеть, в 57 км на северо-восток от Форт-Шевченко. С 1982 года — памятник истории и культуры республиканского значения. В 2026 году на 48-й сессии Комитета всемирного наследия ЮНЕСКО включена в список Всемирного наследия в составе объекта «Скальные мечети и связанные с ними сакральные объекты Мангистау».",
+     "kk": "Сұлтан епе қорымы және жер асты мешіті — Маңғыстау облысының тарих және мәдениет ескерткіштері тізіміне енген діни сәулет ескерткіші; Форт-Шевченкодан солтүстік-шығысқа қарай 57 км жерде. 2026 жылы ЮНЕСКО Бүкіләлемдік мұра комитетінің 48-сессиясында «Маңғыстаудың жартастағы мешіттері және оларға байланысты киелі нысандар» объектісінің құрамында Бүкіләлемдік мұра тізіміне енгізілді.",
+     "en": "Sultan-Epe (Sultan-Upi) is a 10th–19th century memorial complex in Tupkaragan District, a necropolis with an underground mosque 57 km north-east of Fort-Shevchenko. In 2026, at the 48th session of the UNESCO World Heritage Committee, it was inscribed on the World Heritage List as part of the property “Rock-cut mosques and associated sacred sites of Mangystau”."
+    },
+    "heritage": {
+     "source": "ru_sultan",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "В 2026 году на 48-й сессии Комитета всемирного наследия ЮНЕСКО включена в список Всемирного наследия в составе объекта «Скальные мечети и связанные с ними сакральные объекты Мангистау».",
+     "kk": "2026 жылы ЮНЕСКО Бүкіләлемдік мұра комитетінің 48-сессиясында «Маңғыстаудың жартастағы мешіттері және оларға байланысты киелі нысандар» объектісінің құрамында Бүкіләлемдік мұра тізіміне енгізілді.",
+     "en": "In 2026, at the 48th session of the UNESCO World Heritage Committee, it was inscribed on the World Heritage List as part of the property “Rock-cut mosques and associated sacred sites of Mangystau”.",
+     "value": "UNESCO 2026"
+    }
+   }
+  },
+  "masat-ata": {
+   "sources": [
+    "ru_masat"
+   ],
+   "aliases": [
+    "Масат ата",
+    "Masat Ata"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_masat",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Масат-ата — памятник религиозной архитектуры и некрополь республиканского значения, в 25 км к югу от посёлка Уштаган. Полуподземная однокамерная мечеть, вход ориентирован на юг; надгробия XIV—XVIII веков (койтасы) с тамгами.",
+     "kk": "Масат ата — республикалық маңызы бар діни сәулет ескерткіші және қорым, Ұштаған кентінен оңтүстікке қарай 25 км. Жартылай жер асты бір бөлмелі мешіт, кіреберісі оңтүстікке қараған; XIV—XVIII ғасырлардың құлпытастары (қойтастар) таңбалары бар.",
+     "en": "Masat-Ata is a religious architecture monument and necropolis of national significance, 25 km south of Ushtagan. A semi-underground single-room mosque with a south-facing entrance; 14th–18th century koytas gravestones bearing tamgas."
+    }
+   }
+  },
+  "karaman-ata": {
+   "sources": [
+    "ru_karaman",
+    "kk_karaman"
+   ],
+   "aliases": [
+    "Караман ата",
+    "Қараман ата",
+    "Karaman Ata"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_karaman",
+     "lang_status": {
+      "ru": "source",
+      "kk": "source",
+      "en": "translated"
+     },
+     "ru": "Караман-Ата — один из наиболее ранних погребально-культовых комплексов Мангышлака, в Мангистауском районе. Назван в честь суфия Караман-ата. Памятник истории и культуры республиканского значения.",
+     "kk": "Қараман ата қорымы және жер асты мешіті — Маңғыстау облысының республикалық маңызы бар тарих және мәдениет ескерткіштері тізіміне енген ансамбль, XIII—XIX ғасырлардағы діни сәулеттің бірі.",
+     "en": "Karaman-Ata is one of the earliest burial and worship complexes of Mangyshlak, in Mangystau District, named after the Sufi Karaman-Ata; a monument of national significance."
+    }
+   }
+  },
+  "shakpak-ata": {
+   "sources": [
+    "kk_shakpak",
+    "welcomekz_shakpak"
+   ],
+   "aliases": [
+    "Шакпак ата",
+    "Шақпақ ата",
+    "Shakpak Ata"
+   ],
+   "fields": {
+    "description": {
+     "source": "kk_shakpak",
+     "lang_status": {
+      "ru": "translated",
+      "kk": "source",
+      "en": "translated"
+     },
+     "ru": "Мечеть Шакпак-ата — памятник религиозной архитектуры, включённый в государственный список памятников истории и культуры республиканского значения.",
+     "kk": "Шақпақ ата мешіті — республикалық маңызы бар тарих және мәдениет ескерткіштерінің мемлекеттік тізіміне енген діни сәулет өнері ескерткіші.",
+     "en": "The Shakpak-Ata mosque is a religious architecture monument on the state list of historical and cultural monuments of national significance."
+    },
+    "rules": {
+     "source": "welcomekz_shakpak",
+     "lang_status": {
+      "ru": "translated",
+      "kk": "translated",
+      "en": "source"
+     },
+     "ru": "Посетителей просят закрывать плечи и колени и не надевать облегающую одежду. Внутри нужно соблюдать тишину, особенно во время молитвы. Общественного транспорта нет: добраться можно на внедорожнике или с экскурсией.",
+     "kk": "Келушілерден иық пен тізені жабуды және тар киім кимеуді сұрайды. Ішінде, әсіресе намаз кезінде, тыныштық сақтау керек. Қоғамдық көлік жоқ: жол талғамайтын көлікпен немесе экскурсиямен баруға болады.",
+     "en": "Visitors are asked to cover their shoulders and knees and not to wear tight-fitting clothes. Silence must be observed inside, especially during prayers. There is no public transport: you get there by an off-road car or with a guided tour.",
+     "value": [
+      "cover_shoulders_knees",
+      "no_tight_clothes",
+      "silence_inside",
+      "offroad_or_tour"
+     ]
+    },
+    "hours": {
+     "source": "welcomekz_shakpak",
+     "lang_status": {
+      "ru": "translated",
+      "kk": "translated",
+      "en": "source"
+     },
+     "ru": "По данным источника, мечеть открыта с 9:00 до заката; вход бесплатный.",
+     "kk": "Дереккөз бойынша мешіт 9:00-ден күн батқанға дейін ашық; кіру тегін.",
+     "en": "According to the source, the mosque is open from 9:00 until sunset; entry is free.",
+     "value": "09:00-sunset"
+    }
+   }
+  },
+  "sherkala": {
+   "sources": [
+    "ru_sherkala"
+   ],
+   "aliases": [
+    "Шерқала",
+    "Sherkala",
+    "Шер-Кала",
+    "Львиная крепость"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_sherkala",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Шеркала — одиноко стоящая гора примерно в 94 км на северо-восток от Актау и в 18 км от села Шетпе. Название с персидского — «Львиная крепость». Склоны известняковые и отвесные, в горе много пещер; вокруг — россыпь шарообразных конкреций. Считается местной святыней.",
+     "kk": "Шерқала — Ақтаудан солтүстік-шығысқа қарай шамамен 94 км, Шетпе ауылынан 18 км жердегі жеке тұрған тау. Атауы парсы тілінен — «Арыстан қамалы». Әктас беткейлері тік, тауда көп үңгір бар; айналасында шар тәрізді конкрециялар шашылып жатыр. Жергілікті киелі орын саналады.",
+     "en": "Sherkala is a solitary mountain about 94 km north-east of Aktau and 18 km from Shetpe. The name comes from Persian, “Lion's fortress”. Its limestone slopes are sheer and riddled with caves; spherical concretions lie around it. It is considered a local shrine."
+    }
+   }
+  },
+  "karagiye": {
+   "sources": [
+    "ru_karagiye"
+   ],
+   "aliases": [
+    "Карагие",
+    "Батыр",
+    "Қарақия",
+    "Karagiye"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_karagiye",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Карагие (Батыр) — впадина на полуострове Мангышлак примерно в 50 км от Актау; самая глубокая сухая впадина Казахстана (132 м ниже уровня моря).",
+     "kk": "Қарақия ойысы (Батыр) — Маңғыстау түбегіндегі ойыс, Ақтаудан шамамен 50 км; Қазақстандағы ең терең құрғақ ойыс (теңіз деңгейінен 132 м төмен).",
+     "en": "Karagiye (Batyr) is a depression on the Mangyshlak peninsula about 50 km from Aktau, the deepest dry depression in Kazakhstan (132 m below sea level)."
+    },
+    "elevation_source": {
+     "source": "ru_karagiye",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Глубина впадины по источнику: 132 м ниже уровня моря.",
+     "kk": "Дереккөз бойынша ойыстың тереңдігі: теңіз деңгейінен 132 м төмен.",
+     "en": "Depth according to the source: 132 m below sea level.",
+     "value": -132
+    }
+   }
+  },
+  "torysh": {
+   "sources": [
+    "ru_torysh"
+   ],
+   "aliases": [
+    "Долина шаров",
+    "Torysh",
+    "Торыш"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_torysh",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Торыш («Долина шаров») — урочище примерно в 150 км на север от Актау, в 17,5 км на восток от села Таучик. На поверхности лежат шаровидные конкреции диаметром от 10–15 см до 4 м возрастом 40—60 млн лет, образовавшиеся на дне древнего океана Тетис.",
+     "kk": "Торыш («Шарлар алқабы») — Ақтаудан солтүстікке қарай шамамен 150 км, Таушық ауылынан шығысқа қарай 17,5 км жердегі шатқал. Бетінде диаметрі 10–15 см-ден 4 м-ге дейінгі, жасы 40—60 млн жыл шар тәрізді конкрециялар жатыр.",
+     "en": "Torysh (“Valley of Balls”) is a tract about 150 km north of Aktau and 17.5 km east of Taushyk village, with spherical concretions from 10–15 cm up to 4 m across, 40–60 million years old, formed on the floor of the ancient Tethys Ocean."
+    }
+   }
+  },
+  "bozzhyra": {
+   "sources": [
+    "kk_bozzhyra"
+   ],
+   "aliases": [
+    "Бозжира",
+    "Боджира",
+    "Bozzhyra",
+    "Bozjyra",
+    "Бозжыра шатқалы"
+   ],
+   "fields": {
+    "description": {
+     "source": "kk_bozzhyra",
+     "lang_status": {
+      "ru": "translated",
+      "kk": "source",
+      "en": "translated"
+     },
+     "ru": "Урочище Бозжыра — природный объект примерно в 300 км от Актау (по данным источника).",
+     "kk": "Бозжыра шатқалы — Ақтау қаласынан 300 км жерде орналасқан табиғи нысан.",
+     "en": "The Bozzhyra canyon is a natural site about 300 km from Aktau (per the source)."
+    }
+   }
+  },
+  "tuzbair": {
+   "sources": [
+    "kk_tuzbair"
+   ],
+   "aliases": [
+    "Тұзбайыр",
+    "Tuzbair",
+    "сор Тузбаир"
+   ],
+   "fields": {
+    "description": {
+     "source": "kk_tuzbair",
+     "lang_status": {
+      "ru": "translated",
+      "kk": "source",
+      "en": "translated"
+     },
+     "ru": "Тузбаир — солёное озеро (сор) там, где хребет Актау граничит с Западным Устюртом.",
+     "kk": "Тұзбайыр — Ақтау жотасының Батыс Үстіртпен шектесетін тұсындағы тұзды көл.",
+     "en": "Tuzbair is a salt lake (sor) where the Aktau ridge meets the Western Ustyurt."
+    }
+   }
+  },
+  "ustyurt-reserve": {
+   "sources": [
+    "ru_ustyurt",
+    "kk_ustyurt"
+   ],
+   "aliases": [
+    "Үстірт қорығы",
+    "Устюртский заповедник",
+    "Ustyurt reserve"
+   ],
+   "fields": {
+    "description": {
+     "source": "kk_ustyurt",
+     "lang_status": {
+      "ru": "source",
+      "kk": "source",
+      "en": "translated"
+     },
+     "ru": "Устюртский государственный природный заповедник находится в Каракиянском районе Мангистауской области; создан в 1984 году, площадь 223,3 тыс. га.",
+     "kk": "Үстірт мемлекеттік табиғи қорығы — 1984 жылы құрылған; Маңғыстау облысының Қарақия ауданындағы аумағы 223,3 мың га.",
+     "en": "The Ustyurt State Nature Reserve is in Karakiya District of Mangystau Region; founded in 1984, area 223.3 thousand ha."
+    }
+   }
+  },
+  "fort-shevchenko": {
+   "sources": [
+    "ru_fort"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_fort",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Форт-Шевченко — город на полуострове Мангышлак (мыс Тюб-Караган), административный центр Тупкараганского района; рядом порт Баутино.",
+     "kk": "Форт-Шевченко — Маңғыстау түбегіндегі (Түпқараған мүйісі) қала, Түпқараған ауданының әкімшілік орталығы; жанында Баутино порты бар.",
+     "en": "Fort-Shevchenko is a town on the Mangyshlak peninsula (Cape Tyub-Karagan), the centre of Tupkaragan District; the port of Bautino is nearby."
+    }
+   }
+  },
+  "aktau": {
+   "sources": [
+    "ru_aktau"
+   ],
+   "aliases": [
+    "Ақтау",
+    "Aqtau",
+    "Шевченко"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_aktau",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Актау (с 1964 по 1991 год — Шевченко) — портовый город на берегу Каспийского моря, областной центр Мангистауской области.",
+     "kk": "Ақтау (1964—1991 жылдары — Шевченко) — Каспий теңізі жағалауындағы порт қала, Маңғыстау облысының орталығы.",
+     "en": "Aktau (named Shevchenko in 1964–1991) is a port city on the Caspian Sea and the centre of Mangystau Region."
+    }
+   }
+  },
+  "zhetybai": {
+   "sources": [
+    "ru_zhetybai"
+   ],
+   "aliases": [
+    "Жетібай",
+    "Zhetibay"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_zhetybai",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Жетыбай — село в Каракиянском районе, связано с нефтегазовым месторождением Жетыбай. Постоянных водотоков и водоёмов нет; климат резко континентальный, крайне засушливый.",
+     "kk": "Жетібай — Қарақия ауданындағы ауыл, Жетібай мұнай-газ кен орнымен байланысты. Тұрақты су ағындары мен су қоймалары жоқ; климаты күрт континенттік, өте құрғақ.",
+     "en": "Zhetybai is a village in Karakiya District linked to the Zhetybai oil and gas field. There are no permanent streams or ponds; the climate is sharply continental and extremely arid."
+    }
+   }
+  },
+  "kuryk": {
+   "sources": [
+    "ru_kuryk"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_kuryk",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Курык (до 1993 года — Ералиев) — село на берегу Каспийского моря, административный центр Каракиянского района.",
+     "kk": "Құрық (1993 жылға дейін — Ералиев) — Каспий жағасындағы ауыл, Қарақия ауданының орталығы.",
+     "en": "Kuryk (Yeraliyev until 1993) is a village on the Caspian coast, the centre of Karakiya District."
+    }
+   }
+  },
+  "shetpe": {
+   "sources": [
+    "ru_shetpe"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_shetpe",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Шетпе — село, административный центр Мангистауского района.",
+     "kk": "Шетпе — ауыл, Маңғыстау ауданының әкімшілік орталығы.",
+     "en": "Shetpe is a village, the administrative centre of Mangystau District."
+    }
+   }
+  },
+  "beyneu": {
+   "sources": [
+    "ru_beyneu"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_beyneu",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Бейнеу — село, административный центр Бейнеуского района; по данным на 2017 год — самое большое по населению село Казахстана (свыше 50 000 человек).",
+     "kk": "Бейнеу — ауыл, Бейнеу ауданының әкімшілік орталығы; 2017 жылғы деректер бойынша халқы ең көп ауыл (50 000-нан астам).",
+     "en": "Beyneu is a village, the centre of Beyneu District; as of 2017 the most populous village in Kazakhstan (over 50,000 people)."
+    }
+   }
+  },
+  "kaidak": {
+   "sources": [
+    "ru_kaidak"
+   ],
+   "aliases": [
+    "Қайдақ",
+    "сор Кайдак"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_kaidak",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Кайдак — бывший мелководный залив Каспийского моря длиной около 135—160 км, ограничивающий с востока полуостров Бузачи; дно на 28—34 м ниже уровня Каспия.",
+     "kk": "Қайдақ — Каспийдің бұрынғы таяз шығанағы, ұзындығы шамамен 135—160 км, Бозащы түбегін шығыстан шектейді.",
+     "en": "Kaidak is a former shallow Caspian bay about 135–160 km long that bounds the Buzachi peninsula on the east; its floor lies 28–34 m below the Caspian level."
+    }
+   }
+  },
+  "dead-kultuk": {
+   "sources": [
+    "ru_kultuk"
+   ],
+   "aliases": [
+    "Өлі қолтық",
+    "Мертвый Култук"
+   ],
+   "fields": {
+    "description": {
+     "source": "ru_kultuk",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Мёртвый Култук — залив у северо-восточного берега Каспия, частично периодически пересыхающий и превращающийся в сор (солончак).",
+     "kk": "Өлі қолтық — Каспийдің солтүстік-шығыс жағалауындағы шығанақ, мезгіл-мезгіл ішінара кеуіп, сорға айналады.",
+     "en": "Dead Kultuk is a bay on the north-eastern Caspian shore that periodically dries out in part and turns into a sor (salt flat)."
+    }
+   }
+  }
+ },
+ "extra_records": {
+  "emergency-kz": {
+   "names": {
+    "ru": [
+     "Экстренные службы Казахстана"
+    ],
+    "kk": [
+     "Қазақстанның шұғыл қызметтері"
+    ],
+    "en": [
+     "Kazakhstan emergency services"
+    ]
+   },
+   "aliases": [
+    "112",
+    "101",
+    "скорая",
+    "полиция",
+    "МЧС",
+    "ТЖМ",
+    "emergency",
+    "жедел жәрдем"
+   ],
+   "coordinates": [
+    51.1695,
+    43.6355
+   ],
+   "type": "emergency_service",
+   "osm_kind": null,
+   "sources": [
+    "mchs112"
+   ],
+   "confidence": "high",
+   "fields": {
+    "contacts": {
+     "source": "mchs112",
+     "lang_status": {
+      "ru": "source",
+      "kk": "translated",
+      "en": "translated"
+     },
+     "ru": "Единый номер вызова экстренных служб — 112 (противопожарная служба, полиция, скорая медицинская помощь). Пожарная служба — 101.",
+     "kk": "Шұғыл қызметтерді шақырудың бірыңғай нөмірі — 112 (өрт сөндіру қызметі, полиция, жедел медициналық жәрдем). Өрт сөндіру қызметі — 101.",
+     "en": "The single emergency number is 112 (fire service, police, ambulance). Fire service: 101.",
+     "value": {
+      "112": "единый номер: пожарные, полиция, скорая",
+      "101": "противопожарная служба"
+     }
+    }
+   }
+  }
+ }
+}

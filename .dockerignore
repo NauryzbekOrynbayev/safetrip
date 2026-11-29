@@ -1,0 +1,10 @@
+state
+eval
+docs
+**/__pycache__
+models/qwen3-1.7b-q4_k_m.gguf
+models/gemma3-1b-q4_k_m.gguf
+models/pull.log
+dist
+*.tar
+*.tar.gz

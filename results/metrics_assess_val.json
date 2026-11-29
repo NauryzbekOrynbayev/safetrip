@@ -1,0 +1,26 @@
+{
+ "n": 22,
+ "level_macro_f1": 1.0,
+ "level_f1": {
+  "red": 1.0,
+  "yellow": 1.0,
+  "green": 1.0
+ },
+ "level_accuracy": 1.0,
+ "red_recall": 1.0,
+ "red_fpr": 0.0,
+ "factor_micro_f1": 1.0,
+ "factor_precision": 1.0,
+ "factor_recall": 1.0,
+ "factor_errors": {
+  "missed": [],
+  "extra": []
+ },
+ "mitigation_micro_f1": 1.0,
+ "mitigation_precision": 1.0,
+ "mitigation_recall": 1.0,
+ "mitigation_errors": {
+  "missed": [],
+  "extra": []
+ }
+}

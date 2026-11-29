@@ -1,0 +1,7 @@
+__pycache__/
+state/
+dist/
+models/*.gguf
+models/*.LICENSE
+*.tar
+*.tar.gz

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://safetrip.local/schemas/road_edge.schema.json",
+  "title": "Directed road edge: a Feature of geo/roads.geojson (Point features with properties.kind = node describe nodes)",
+  "type": "object",
+  "required": ["type", "properties", "geometry"],
+  "properties": {
+    "type": {"const": "Feature"},
+    "geometry": {"type": "object", "properties": {"type": {"enum": ["LineString", "MultiLineString", "Point"]}}},
+    "properties": {
+      "type": "object",
+      "required": ["id", "from", "to", "length_km", "surface"],
+      "properties": {
+        "id": {"type": "string"}, "from": {"type": "string"}, "to": {"type": "string"},
+        "length_km": {"type": "number", "exclusiveMinimum": 0},
+        "surface": {"type": "string", "enum": ["asphalt", "gravel", "dirt", "offroad", "асфальт", "грейдер", "грунт", "бездорожье"]},
+        "offroad": {"type": "boolean"}, "requires_4wd": {"type": "boolean"}, "no_coverage": {"type": "boolean"},
+        "sor": {"type": "boolean"}, "open_terrain": {"type": "boolean"}, "restricted": {"type": "boolean"},
+        "zone": {"type": "string", "description": "restricted zone id (permit)"},
+        "sor_id": {"type": "string"},
+        "confidence": {"type": "object", "description": "per-attribute confidence: osm_tag | inferred | heuristic"},
+        "osm_ways": {"type": "array", "items": {"type": "integer"}}
+      }
+    }
+  }
+}

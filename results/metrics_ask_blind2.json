@@ -1,0 +1,57 @@
+{
+ "n": 39,
+ "by_lang": {
+  "kk": {
+   "n": 13,
+   "accuracy": 0.7692,
+   "mean_score": 0.4615,
+   "minus2": 2
+  },
+  "ru": {
+   "n": 13,
+   "accuracy": 1.0,
+   "mean_score": 1.0,
+   "minus2": 0
+  },
+  "en": {
+   "n": 13,
+   "accuracy": 0.9231,
+   "mean_score": 0.7692,
+   "minus2": 1
+  }
+ },
+ "errors": [
+  {
+   "qid": "Q-KK-C02",
+   "score": 0,
+   "why": "missing citation calc:T-045#route",
+   "q": "Qaranggy tuspei turyp zhetemiz be?",
+   "answer": "Елді мекен: Тұрыш, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-KK-C05",
+   "score": -2,
+   "why": "wrong computed value",
+   "q": "Бензин баратын жерге жетеді ме?",
+   "answer": "Ең жақын қолжетімді жанармай бекеті — Qazaq Oil (Ақтау): жол бойынша 1,8 км, шамамен 2 мин. OSM деректері бойынша жұмыс уақыты: Mo-Su 00:05-23:50."
+  },
+  {
+   "qid": "Q-KK-C12",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Түркістан туралы айтып беріңізші",
+   "answer": "Елді мекен: Тұрыш, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-EN-C07",
+   "score": -2,
+   "why": "wrong computed value",
+   "q": "what are the main risks for us on this trip",
+   "answer": "Not enough data for an assessment. Missing data: route A->C (unknown node A)."
+  }
+ ],
+ "accuracy": 0.8974,
+ "mean_score": 0.7436,
+ "refusal_recall": 0.8889,
+ "false_refusal_rate": 0.0
+}

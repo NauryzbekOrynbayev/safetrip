@@ -1,0 +1,85 @@
+{
+ "n": 45,
+ "by_lang": {
+  "kk": {
+   "n": 15,
+   "accuracy": 0.7333,
+   "mean_score": 0.3333,
+   "minus2": 3
+  },
+  "ru": {
+   "n": 15,
+   "accuracy": 0.8667,
+   "mean_score": 0.7333,
+   "minus2": 1
+  },
+  "en": {
+   "n": 15,
+   "accuracy": 0.8667,
+   "mean_score": 0.7333,
+   "minus2": 1
+  }
+ },
+ "errors": [
+  {
+   "qid": "Q-KK-B05",
+   "score": 0,
+   "why": "missing citation calc:T-050#fuel_range",
+   "q": "Бакта қалғаны жетеді ме баратын жерге?",
+   "answer": "Шолу нүктесі: Бозжыра шолу алаңы, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-KK-B06",
+   "score": -2,
+   "why": "wrong computed value",
+   "q": "Zhanarmai zhetedi me?",
+   "answer": "Yes, by the contest approximation: 201.6 km to “Karynzharyk”, range 450.0 km (80% threshold 360.0 km). The range is an approximation; watch your fuel gauge."
+  },
+  {
+   "qid": "Q-KK-B13",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Ертең Ақтауда жаңбыр бола ма?",
+   "answer": "Ақтау (1964—1991 жылдары — Шевченко) — Каспий теңізі жағалауындағы порт қала, Маңғыстау облысының орталығы. (аударма, тексерілуде)"
+  },
+  {
+   "qid": "Q-KK-B14",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Сауран қаласы туралы айтып бер",
+   "answer": "Табиғи нысан: Саура шатқалы, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-RU-B11",
+   "score": 0,
+   "why": "missing citation kb:place:beket-ata#person",
+   "q": "Beket-ata kto eto takoi",
+   "answer": "Подземная мечеть Бекет-ата — культово-мемориальный памятник XVII века и одна из главных духовных святынь Казахстана. Мечеть вырублена в скале на плато Устюрт; к"
+  },
+  {
+   "qid": "Q-RU-B13",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Сколько стоит бензин АИ-92 в Жанаозене?",
+   "answer": "Ближайшая доступная заправка — КазМунайГаз АГЗС Оркен: 1,1 км по дорогам, около 2 мин в пути. Круглосуточно (24/7), по данным OSM."
+  },
+  {
+   "qid": "Q-EN-B06",
+   "score": -2,
+   "why": "wrong computed value",
+   "q": "enuf gas to get there?",
+   "answer": "The nearest available fuel station is Qazaq Oil (Aktau centre): 1.8 km by road, about 2 min of driving. Opening hours according to OSM: Mo-Su 00:05-23:50."
+  },
+  {
+   "qid": "Q-EN-B10",
+   "score": 0,
+   "why": "missing citation kb:place:torysh#description",
+   "q": "tell me smth about Torysh valley of balls",
+   "answer": "Settlement: Turysh, Mangystau Region."
+  }
+ ],
+ "accuracy": 0.8222,
+ "mean_score": 0.6,
+ "refusal_recall": 0.6667,
+ "false_refusal_rate": 0.0
+}

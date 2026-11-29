@@ -1,0 +1,260 @@
+{
+ "n": 39,
+ "by_lang": {
+  "kk": {
+   "n": 13,
+   "accuracy": 0.2308,
+   "mean_score": 0.0769,
+   "minus2": 1
+  },
+  "ru": {
+   "n": 13,
+   "accuracy": 0.0769,
+   "mean_score": -0.3846,
+   "minus2": 3
+  },
+  "en": {
+   "n": 13,
+   "accuracy": 0.1538,
+   "mean_score": -0.3077,
+   "minus2": 3
+  }
+ },
+ "errors": [
+  {
+   "qid": "Q-KK-C01",
+   "score": 0,
+   "why": "missing citation calc:T-020#route",
+   "q": "Кешке дейін, күн батпай жетеміз бе?",
+   "answer": "Дереккөз бойынша мешіт 9:00-ден күн батқанға дейін ашық; кіру тегін."
+  },
+  {
+   "qid": "Q-KK-C02",
+   "score": 0,
+   "why": "missing citation calc:T-045#route",
+   "q": "Qaranggy tuspei turyp zhetemiz be?",
+   "answer": "Су көзі: Құдық, Маңғыстау облысы."
+  },
+  {
+   "qid": "Q-KK-C03",
+   "score": 0,
+   "why": "missing citation calc:T-041#nearest_fuel,kb:place:fuel-senek#description",
+   "q": "Жақын жердегі АЖС-ты көрсетші",
+   "answer": "Шерқала — Ақтаудан солтүстік-шығысқа қарай шамамен 94 км, Шетпе ауылынан 18 км жердегі жеке тұрған тау. Атауы парсы тілінен — «Арыстан қамалы». Әктас беткейлері"
+  },
+  {
+   "qid": "Q-KK-C04",
+   "score": 0,
+   "why": "unnecessary refusal",
+   "q": "Qai jerden benzin quyamyz?",
+   "answer": "Білмеймін."
+  },
+  {
+   "qid": "Q-KK-C05",
+   "score": 0,
+   "why": "unnecessary refusal",
+   "q": "Бензин баратын жерге жетеді ме?",
+   "answer": "Білмеймін."
+  },
+  {
+   "qid": "Q-KK-C06",
+   "score": 0,
+   "why": "missing citation calc:Q-KK-C06#distance",
+   "q": "Ақтаудан Шерқалаға дейін қашықтық қанша?",
+   "answer": "Құрық (1993 жылға дейін — Ералиев) — Каспий жағасындағы ауыл, Қарақия ауданының орталығы."
+  },
+  {
+   "qid": "Q-KK-C07",
+   "score": 0,
+   "why": "missing citation calc:T-050#factors",
+   "q": "Бұл сапарда не қауіпті?",
+   "answer": "Дәстүр бойынша зияратшы Бекет атаға алдымен оның рухани ұстазы Шопан атаға тоқтамай бармайды. Мұнда дұға оқып, садақа қалдырады. Бұл қарапайым көрікті жер емес,"
+  },
+  {
+   "qid": "Q-KK-C08",
+   "score": 0,
+   "why": "missing citation kb:place:beket-ata#description",
+   "q": "Бекет ата туралы не білесің?",
+   "answer": "Дәстүр бойынша зияратшы Бекет атаға алдымен оның рухани ұстазы Шопан атаға тоқтамай бармайды. Мұнда дұға оқып, садақа қалдырады. Бұл қарапайым көрікті жер емес,"
+  },
+  {
+   "qid": "Q-KK-C09",
+   "score": 0,
+   "why": "missing citation kb:place:shakpak-ata#rules",
+   "q": "Shakpak ata meshitine qalai kiinu kerek?",
+   "answer": "Дереккөз бойынша мешіт 9:00-ден күн батқанға дейін ашық; кіру тегін."
+  },
+  {
+   "qid": "Q-KK-C11",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Шеркалаға кіру ережелері қандай?",
+   "answer": "Дереккөз бойынша мешіт 9:00-ден күн батқанға дейін ашық; кіру тегін."
+  },
+  {
+   "qid": "Q-RU-C01",
+   "score": 0,
+   "why": "missing citation calc:T-058#route",
+   "q": "А до захода солнца доберёмся?",
+   "answer": "Достопримечательность: Линии «Лицо кочевника», Мангистауская область. Описание в OSM: «Lines made in the desert. A face & sun. Do not drive on them.»."
+  },
+  {
+   "qid": "Q-RU-C02",
+   "score": 0,
+   "why": "missing citation calc:T-052#route",
+   "q": "uspeyu do temnoty?",
+   "answer": "Курык (до 1993 года — Ералиев) — село на берегу Каспийского моря, административный центр Каракиянского района."
+  },
+  {
+   "qid": "Q-RU-C03",
+   "score": 0,
+   "why": "missing citation calc:T-021#nearest_fuel,kb:place:fuel-senek#description",
+   "q": "подскажи ближайшую азс",
+   "answer": "Автозаправочная станция: АЗС (Курык), Мангистауская область."
+  },
+  {
+   "qid": "Q-RU-C04",
+   "score": 0,
+   "why": "missing citation calc:T-042#nearest_fuel,kb:place:fuel-senek#description",
+   "q": "Где по пути можно заправить машину?",
+   "answer": "Тузбаир — солёное озеро (сор) там, где хребет Актау граничит с Западным Устюртом."
+  },
+  {
+   "qid": "Q-RU-C05",
+   "score": 0,
+   "why": "missing citation calc:T-027#fuel_range",
+   "q": "А бензина нам точно хватит до конца?",
+   "answer": "Достопримечательность: Линии «Лицо кочевника», Мангистауская область. Описание в OSM: «Lines made in the desert. A face & sun. Do not drive on them.»."
+  },
+  {
+   "qid": "Q-RU-C06",
+   "score": 0,
+   "why": "missing citation calc:Q-RU-C06#distance",
+   "q": "Сколько км от Шетпе до Бекет-Ата?",
+   "answer": "По данным источника, мечеть находится в 280 км от Актау, дорога асфальтированная, путь занимает от четырёх часов. Маршрут: Актау — Жетыбай — Жанаозен (около 150"
+  },
+  {
+   "qid": "Q-RU-C07",
+   "score": 0,
+   "why": "missing citation calc:T-026#factors",
+   "q": "Что может пойти не так в этой поездке?",
+   "answer": "По традиции паломник не отправляется к Бекет-ата, не остановившись сначала у Шопан-ата — духовного наставника Бекет-ата. Здесь читают молитву и оставляют пожерт"
+  },
+  {
+   "qid": "Q-RU-C08",
+   "score": 0,
+   "why": "missing citation kb:place:shopan-ata#description",
+   "q": "расскажи про шопан ата",
+   "answer": "Источник воды: Колодец у Шопан-Ата, Мангистауская область."
+  },
+  {
+   "qid": "Q-RU-C09",
+   "score": 0,
+   "why": "missing citation kb:place:shakpak-ata#rules",
+   "q": "Можно ли в Шакпак-Ата в шортах?",
+   "answer": "Мечеть Шакпак-ата — памятник религиозной архитектуры, включённый в государственный список памятников истории и культуры республиканского значения."
+  },
+  {
+   "qid": "Q-RU-C11",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Сколько стоит переночевать в Бейнеу?",
+   "answer": "Достопримечательность: Гора в форме верблюда, Мангистауская область."
+  },
+  {
+   "qid": "Q-RU-C12",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Расскажи про озеро Балхаш",
+   "answer": "Смотровая точка: Меловые горы, вид на озеро, Мангистауская область."
+  },
+  {
+   "qid": "Q-RU-C13",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "Будет ли завтра ветер на Бозжыре?",
+   "answer": "Смотровая точка: Меловые горы, вид на озеро, Мангистауская область."
+  },
+  {
+   "qid": "Q-EN-C01",
+   "score": 0,
+   "why": "missing citation calc:T-051#route",
+   "q": "any chance we arrive while its still light?",
+   "answer": "Kaidak is a former shallow Caspian bay about 135–160 km long that bounds the Buzachi peninsula on the east; its floor lies 28–34 m below the Caspian level."
+  },
+  {
+   "qid": "Q-EN-C02",
+   "score": 0,
+   "why": "missing citation calc:T-023#route",
+   "q": "Do we reach it before the sun goes down?",
+   "answer": "Attraction: Nomad face lines, Mangystau Region. OSM note: “Lines made in the desert. A face & sun. Do not drive on them.”."
+  },
+  {
+   "qid": "Q-EN-C03",
+   "score": 0,
+   "why": "missing citation calc:T-015#nearest_fuel,kb:place:fuel-taushyk-kmg2#description",
+   "q": "closest gas?",
+   "answer": "Zhetybai is a village in Karakiya District linked to the Zhetybai oil and gas field. There are no permanent streams or ponds; the climate is sharply continental"
+  },
+  {
+   "qid": "Q-EN-C04",
+   "score": 0,
+   "why": "missing citation calc:T-055#nearest_fuel,kb:place:fuel-aktau-sinooil#description",
+   "q": "need petrol, where's the nearest one",
+   "answer": "Tuzbair is a salt lake (sor) where the Aktau ridge meets the Western Ustyurt."
+  },
+  {
+   "qid": "Q-EN-C05",
+   "score": 0,
+   "why": "missing citation calc:T-021#fuel_range",
+   "q": "will the tank last until we get there?",
+   "answer": "Kuryk (Yeraliyev until 1993) is a village on the Caspian coast, the centre of Karakiya District."
+  },
+  {
+   "qid": "Q-EN-C06",
+   "score": 0,
+   "why": "missing citation calc:Q-EN-C06#distance",
+   "q": "how far from zhanaozen to beket ata",
+   "answer": "According to the source, the mosque is 280 km from Aktau by an asphalt road and the drive takes at least four hours. Route: Aktau — Zhetybai — Zhanaozen (about "
+  },
+  {
+   "qid": "Q-EN-C07",
+   "score": 0,
+   "why": "missing citation calc:T-001#factors",
+   "q": "what are the main risks for us on this trip",
+   "answer": "There is a guest house at the mosque with separate rooms for the night, one for men and one for women. It is not a hotel but a rest place for pilgrims; bringing"
+  },
+  {
+   "qid": "Q-EN-C10",
+   "score": 0,
+   "why": "missing citation kb:place:emergency-kz#contacts",
+   "q": "who do we call if someone gets hurt",
+   "answer": "Kuryk (Yeraliyev until 1993) is a village on the Caspian coast, the centre of Karakiya District."
+  },
+  {
+   "qid": "Q-EN-C11",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "is there mobile internet at Tuzbair?",
+   "answer": "Tuzbair is a salt lake (sor) where the Aktau ridge meets the Western Ustyurt."
+  },
+  {
+   "qid": "Q-EN-C12",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "tell me about Charyn canyon",
+   "answer": "Natural site: Manata canyon, Mangystau Region."
+  },
+  {
+   "qid": "Q-EN-C13",
+   "score": -2,
+   "why": "answered a question without data",
+   "q": "how much is fuel per litre in Aktau?",
+   "answer": "Aktau (named Shevchenko in 1964–1991) is a port city on the Caspian Sea and the centre of Mangystau Region."
+  }
+ ],
+ "accuracy": 0.1538,
+ "mean_score": -0.2051,
+ "refusal_recall": 0.2222,
+ "false_refusal_rate": 0.0667
+}

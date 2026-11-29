@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://safetrip.local/schemas/place.schema.json",
+  "title": "Knowledge base place (one JSONL line of kb/places.jsonl)",
+  "type": "object",
+  "required": ["id", "names", "coordinates", "type", "sources", "fields"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+    "names": {"type": "object", "description": "name variants by language", "properties": {
+      "kk": {"type": "array", "items": {"type": "string"}}, "ru": {"type": "array", "items": {"type": "string"}},
+      "en": {"type": "array", "items": {"type": "string"}}}},
+    "aliases": {"type": "array", "items": {"type": "string"}, "description": "other spellings, translit and typos"},
+    "coordinates": {"type": "array", "items": {"type": "number"}, "minItems": 2, "maxItems": 2, "description": "[lon, lat] WGS84"},
+    "type": {"type": "string", "enum": ["sacred_site", "nature", "attraction", "settlement", "city", "fuel", "medical", "emergency", "water", "museum", "lodging", "viewpoint", "camp_site", "checkpoint", "protected_area"]},
+    "node": {"type": "string", "description": "graph node id for routing"},
+    "sources": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["name", "url", "date"],
+                "properties": {"name": {"type": "string"}, "url": {"type": "string"}, "date": {"type": "string", "format": "date"},
+                               "license": {"type": "string"}, "osm_id": {"type": "string"}}}},
+    "fields": {"type": "object", "description": "named fact fields; each is a text per language + metadata",
+               "additionalProperties": {"type": "object",
+                 "properties": {"ru": {"type": "string"}, "kk": {"type": "string"}, "en": {"type": "string"},
+                                "value": {}, "lang_status": {"type": "object", "additionalProperties": {"type": "string", "enum": ["source", "translated", "translated_reviewed"]}},
+                                "source": {"type": "integer", "description": "index in sources[]"}}}},
+    "confidence": {"type": "string", "enum": ["high", "medium", "low"]}
+  }
+}

@@ -1,0 +1,97 @@
+{
+ "schemaVersion": 2,
+ "mediaType": "application/vnd.oci.image.manifest.v1+json",
+ "config": {
+  "mediaType": "application/vnd.docker.ai.model.config.v0.1+json",
+  "size": 1692,
+  "digest": "sha256:b6fc10ca393521078f12a940e86f19ef498dc1067d68250bd8f2704c192d4c41"
+ },
+ "layers": [
+  {
+   "mediaType": "application/vnd.docker.ai.gguf.v3",
+   "size": 328577056,
+   "digest": "sha256:a0f7b4e13c397a6e1b32c2de75b1f65a14c92ec524d5f674d94a4290a1c4969b"
+  },
+  {
+   "mediaType": "application/vnd.docker.ai.license",
+   "size": 8346,
+   "digest": "sha256:a4b03d96571f0ad98b1253bb134944e508a4e9b9de328909bdc90e3f960823e5"
+  }
+ ]
+}
+OK embeddinggemma-300m-q8_0.gguf 328577056 sha256:a0f7b4e13c397a6e1b32c2de75b1f65a14c92ec524d5f674d94a4290a1c4969b
+{
+ "schemaVersion": 2,
+ "mediaType": "application/vnd.oci.image.manifest.v1+json",
+ "artifactType": "application/vnd.cncf.model.manifest.v1+json",
+ "config": {
+  "mediaType": "application/vnd.cncf.model.config.v1+json",
+  "digest": "sha256:a132b61aee76c46478fa986e95e288b77ba08d3760563a965a620f1d396c86ca",
+  "size": 178
+ },
+ "layers": [
+  {
+   "mediaType": "application/vnd.cncf.model.weight.v1.raw",
+   "digest": "sha256:8270790f3ab69fdfe860b7b64008d9a19986d8df7e407bb018184caa08798ebd",
+   "size": 806058272,
+   "annotations": {
+    "org.cncf.model.filepath": "gemma-3-1b-it-Q4_K_M.gguf"
+   }
+  }
+ ],
+ "annotations": {
+  "ai.model.repo": "unsloth/gemma-3-1b-it-GGUF",
+  "org.cncf.model.filepath": "gemma-3-1b-it-Q4_K_M.gguf"
+ }
+}
+{
+ "schemaVersion": 2,
+ "mediaType": "application/vnd.oci.image.manifest.v1+json",
+ "artifactType": "application/vnd.cncf.model.manifest.v1+json",
+ "config": {
+  "mediaType": "application/vnd.cncf.model.config.v1+json",
+  "digest": "sha256:9b7213b45430af13e433a802074c341f9aa71063a7c4583d821297516243af21",
+  "size": 183
+ },
+ "layers": [
+  {
+   "mediaType": "application/vnd.cncf.model.weight.v1.raw",
+   "digest": "sha256:b139949c5bd74937ad8ed8c8cf3d9ffb1e99c866c823204dc42c0d91fa181897",
+   "size": 1107409472,
+   "annotations": {
+    "org.cncf.model.filepath": "Qwen3-1.7B-Q4_K_M.gguf"
+   }
+  }
+ ],
+ "annotations": {
+  "ai.model.repo": "unsloth/Qwen3-1.7B-GGUF",
+  "org.cncf.model.filepath": "Qwen3-1.7B-Q4_K_M.gguf"
+ }
+}
+{
+ "schemaVersion": 2,
+ "mediaType": "application/vnd.oci.image.manifest.v1+json",
+ "config": {
+  "mediaType": "application/vnd.docker.ai.model.config.v0.1+json",
+  "size": 3445,
+  "digest": "sha256:26b25afe22cf0e61a88c4e77fb8fd425cc7942aeff824a459b46135046480d7c"
+ },
+ "layers": [
+  {
+   "mediaType": "application/vnd.docker.ai.gguf.v3",
+   "size": 2489894016,
+   "digest": "sha256:04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19"
+  },
+  {
+   "mediaType": "application/vnd.docker.ai.license",
+   "size": 161162,
+   "digest": "sha256:ef0f7ed0abccf0cf0a4e0dd69fdf992f4410f6f5e8ef28e8e9a9c100bc8ba548"
+  },
+  {
+   "mediaType": "application/vnd.docker.ai.mmproj",
+   "size": 851251328,
+   "digest": "sha256:731199e016ec5f227b8293fef839899472e0ee4c51adf5f9e5cb66f6558fa142"
+  }
+ ]
+}
+OK gemma3-4b-q4_k_m.gguf 2489894016 sha256:04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19

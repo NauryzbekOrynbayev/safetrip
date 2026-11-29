@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://safetrip.local/schemas/assess_output.schema.json",
+  "title": "Result of safetrip assess (one JSONL line)",
+  "type": "object",
+  "required": ["trip_id", "risk", "segments", "factors", "mitigations"],
+  "properties": {
+    "trip_id": {"type": "string"},
+    "risk": {"enum": ["red", "yellow", "green", "insufficient_data"]},
+    "status": {"enum": ["ok", "insufficient_data", "error"]},
+    "missing": {"type": "array", "items": {"type": "string"}},
+    "segments": {"type": "array", "items": {"type": "object", "required": ["id", "distance_km", "drive_min"]}},
+    "factors": {"type": "array", "items": {"type": "object", "required": ["code", "segment", "day", "evidence"],
+      "properties": {"code": {"enum": ["fuel_gap", "no_coverage_long", "sor_wet", "after_sunset", "heat_water", "single_vehicle_offroad", "vehicle_mismatch", "long_drive", "wind_dust", "cliff_camp", "permit_required", "sacred_site_rules"]}}}},
+    "mitigations": {"type": "array", "items": {"type": "object", "required": ["code"]}},
+    "summary_ru": {"type": "string"}, "summary_kk": {"type": "string"}, "summary_en": {"type": "string"}
+  }
+}

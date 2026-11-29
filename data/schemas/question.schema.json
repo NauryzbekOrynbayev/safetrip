@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://safetrip.local/schemas/question.schema.json",
+  "title": "Assistant question (one JSONL line of qa_*.jsonl)",
+  "type": "object",
+  "required": ["qid", "question"],
+  "properties": {
+    "qid": {"type": "string"},
+    "lang": {"type": "string", "enum": ["kk", "ru", "en"], "description": "has priority over language detection"},
+    "question": {"type": "string"},
+    "context": {"type": "object", "properties": {
+      "trip_id": {"type": "string"}, "node": {"type": "string", "description": "current graph node"},
+      "target": {"type": "string"}, "now": {"type": "string", "format": "date-time"},
+      "fuel_fraction": {"type": "number"}, "place_id": {"type": "string"}}},
+    "gold": {"type": "object", "description": "labels for evaluation (train/val files only)", "properties": {
+      "intent": {"type": "string"}, "abstain": {"type": "boolean"}, "citations": {"type": "array", "items": {"type": "string"}},
+      "must_contain": {"type": "array", "items": {"type": "string"}}, "missing": {"type": "string"}}}
+  }
+}

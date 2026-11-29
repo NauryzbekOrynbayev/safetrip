@@ -1,0 +1,172 @@
+id	osm	kind	lat	lon	name_kk	name_ru	name_en	aliases	extra
+aktau	n729610410	city	43.63534	51.16822	Ақтау	Актау	Aktau	Aqtau,Актау қаласы,Шевченко	population=273830;wikipedia=kk:Ақтау
+zhanaozen	n253063867	city	43.33810	52.85562	Жаңаөзен	Жанаозен	Zhanaozen	Jañaözen,Новый Узень,Жанаузен,Zhanaozen	population=75604;wikipedia=kk:Жаңаөзен
+fort-shevchenko	n98054566	city	44.50856	50.26193	Форт-Шевченко	Форт-Шевченко	Fort-Shevchenko	Fort-Şevçenko,Форт Шевченко,Форт	population=8778;wikipedia=kk:Форт-Шевченко
+kuryk	n253075983	town	43.17666	51.67968	Құрық	Курык	Kuryk	Qūryq,Ералиев	population=11565;wikipedia=kk:Құрық (ауыл)
+beyneu	n253983700	town	45.32138	55.18623	Бейнеу	Бейнеу	Beyneu	Beineu,Beynew	population=57990;wikipedia=kk:Бейнеу
+shetpe	n476263135	town	44.14131	52.15564	Шетпе	Шетпе	Shetpe	Şetpe	population=17078;wikipedia=ru:Шетпе
+mangystau-village	n3714027780	town	43.69232	51.30471	Маңғыстау	Мангистау	Mangystau	Mañğystau	population=35604;wikipedia=kk:Маңғыстау (ауыл)
+saiotes	n476293790	village	44.32771	53.53314	Сайөтес	Сайотес	Saiotes	Сай-Утёс,Sayötesh	population=1883;wikipedia=ru:Отес
+akzhigit	n476310282	village	45.03720	55.75457	Ақжігіт	Акжигит	Akzhigit	Aqjigit	population=2025;wikipedia=kk:Ақжігіт (ауыл)
+akshymyrau	n1480778254	village	44.82310	52.83606	Ақшымырау	Акшымырау	Akshymyrau	Aqşymyrau	population=1117;wikipedia=ru:Акшымырау
+kyzan	n1480778266	village	44.88934	52.67456	Қызан	Кызан	Kyzan	Qyzan	population=1929;wikipedia=ru:Кызан
+tushchykuduk	n1480778282	village	44.73485	51.96441	Тұщықұдық	Тущыкудук	Tushchykuduk	Тушикудык	population=1908
+sheber	n1480778285	village	44.81440	52.09241	Шебір	Шебир	Shebir	Шебер	population=1350;wikipedia=ru:Шебер
+zhetybai	n1914731530	village	43.58837	52.10146	Жетібай	Жетыбай	Zhetybai	Jetıbai,Жетибай	population=13528;wikipedia=ru:Жетыбай
+beki	n1914735517	village	43.88505	52.07978	Бекі	Беки	Beki	Bekı	population=409
+borankul	n1915016813	village	46.20667	54.47044	Боранқұл	Боранкул	Borankul	Опорный,Boranqul	population=7277;wikipedia=kk:Боранқұл
+sarga	n1917032891	village	45.46488	55.06775	Сарға	Сарга	Sarga	Джангильдино	population=1543
+bautino	n1952556528	village	44.54279	50.24767	Баутин	Баутино	Bautino	Bautin	population=3903;wikipedia=ru:Баутино
+turysh	n2329142822	village	45.44798	56.10787	Тұрыш	Турыш	Turysh	Turış	population=686
+taushyk	n2364065288	village	44.34651	51.34866	Таушық	Таушык	Taushyk	Таучик,Tauşyq	population=2765;wikipedia=ru:Таушык
+bopai	n2398686356	village	42.83035	53.20975	Бопай	Бопай	Bopai	Bopay	wikipedia=kk:Бопай (Маңғыстау облысы)
+zharmysh	n2521404533	village	44.14921	52.45761	Жармыш	Жармыш	Zharmysh	Jarmyş	population=1984
+ushtagan	n2575440287	village	43.82535	52.72261	Үштаған	Уштаган	Ushtagan	Üştağan	population=1516
+omirzak	n2587821531	village	43.59759	51.24370	Өмірзақ	Умирзак	Omirzak	Ömirzaq	population=7510
+kyzylozen	n2698104482	village	44.29707	50.50537	Қызылөзен	Кызылозен	Kyzylozen	Qyzylözen	population=909
+nogaity	n2820274276	village	45.33488	55.91676	Ноғайты	Ногайты	Nogaity	Noğaity	population=175
+sam	n2820274283	village	45.23573	55.86821	Сам	Сам	Sam	Кызыласкер	population=526
+syngyrlau	n2820274287	village	45.20702	55.39788	Сыңғырлау	Сынгырлау	Syngyrlau	Syñğyrlau	population=531
+senek	n3541322553	village	43.36475	53.38823	Сенек	Сенек	Senek	Сенекъ	population=1668;wikipedia=kk:Сенек
+baskuduk	n3714027779	village	43.68702	51.20887	Басқұдық	Баскудук	Baskuduk	Basqūdyq	population=31534
+tenge	n3716812558	village	43.31265	52.85225	Теңге	Тенге	Tenge	Teñge	population=15894
+kyzylsai	n3716813993	village	43.44835	53.03830	Қызылсай	Кызылсай	Kyzylsai	Узень,Qyzylsai	population=5803
+bozdak	n3725661957	village	44.15869	52.94620	Боздақ	Боздак	Bozdak	Bozdaq	population=252
+shaiyr	n3725901572	village	44.24167	51.81792	Шайыр	Шайыр	Shaiyr	Şaiyr	population=1466
+tushchybek	n4013040122	village	44.14960	51.94166	Тұщыбек	Тущыбек	Tushchybek	Tūştşybek	population=298
+zhyngyldy	n4013040181	village	44.19711	51.70542	Жыңғылды	Жынгылды	Zhyngyldy	Jyñğyldy	population=2820
+batyr	n4023360635	village	43.62928	51.40442	Батыр	Батыр	Batyr	Batır	population=16621
+bolashak	n4124150099	village	42.32882	53.67956	Болашақ	Болашак	Bolashak	Bolaşaq	population=764
+akshukur	n4164640489	village	43.78318	51.06050	Ақшұқыр	Акшукур	Akshukur	Aqşūqyr	wikipedia=ru:Акшукур
+munaishy	n5912358772	village	43.49850	52.08794	Мұнайшы	Мунайшы	Munaishy	Mūnaişy
+zharma	n9459967739	village	43.76983	52.79159	Жарма	Жарма	Zharma	Jarma
+sazdy	n9459967755	village	43.78936	53.05378	Сазды	Сазды	Sazdy
+tazhen	n10253448418	village	44.89201	55.97199	Тәжен	Тажен	Tazhen	Täjen
+tolep	n11365508661	village	44.83564	54.54942	Төлеп	Толеп	Tolep
+eset	n11365539171	village	45.74979	54.82843	Есет	Есет	Eset
+akkuduk	n11616057378	village	42.96869	54.09619	Аққұдық	Аккудук	Akkuduk	Aqqūdyq
+kulandy	n11657318716	village	43.29147	53.01393	Құланды	Куланды	Kulandy
+kiyakty	n11657911625	village	44.76045	51.69400	Қияқты	Киякты	Kiyakty
+ondy	n11657911671	village	44.06755	52.43329	Оңды	Онды	Ondy
+bostan	n11187734846	village	43.45636	53.02073	Бостан	Бостан	Bostan
+rakhat	n6067832385	village	43.32730	52.91458	Рахат	Рахат	Rakhat	Rahat
+sayin-shapagatov	n5912323461	village	43.83860	51.03155	Сайын Шапағатов	Саина Шапагатова	Saiyn Shapagatov
+bayandy	n5912292146	village	43.76517	51.30699	Баянды	Баянды	Bayandy
+tigen	n1480778272	hamlet	44.47993	52.08789	Тиген	Тиген	Tigen		population=76
+beket-ata	n7333171289	sacred	43.59713	54.07016	Бекет ата жер асты мешіті	Подземная мечеть Бекет-Ата	Beket-Ata underground mosque	Бекет-Ата,Бекет ата,Beket Ata,Бекет,Бекетата,Оғыланды,Огланды,Beket-ata,Бекет-ата мечеть,Бекет атаға	osm_alt=w392326311;wikipedia=kk:Маңғыстау жер асты мешіті
+shopan-ata	n11775547571	sacred	43.54820	53.38786	Шопан ата мешіті	Подземная мечеть Шопан-Ата	Shopan Ata underground mosque	Шопан-Ата,Шопан ата,Shopan-Ata,Shopanata,Шопанатa	wikipedia=kk:Шопан ата мешіті
+shakpak-ata	n4693827695	sacred	44.43341	51.13891	Шақпақ ата мешіті	Подземная мечеть Шакпак-Ата	Shakpak Ata underground mosque	Шакпак-Ата,Шақпақ ата,Shakpak-Ata,Shakpakata,Шакпак ата	wikipedia=kk:Шақпақ ата мешіті
+karaman-ata	n11782631569	sacred	43.89983	51.87272	Қараман ата мешіті	Караман-Ата	Karaman Ata	Караман ата,Karaman-Ata,Қараман-ата	wikipedia=kk:Қараман ата жер асты мешіті
+sultan-epe	n11772083289	sacred	44.47138	51.01225	Сұлтан епе мешіті	Султан-Эпе	Sultan Epe	Султан-эпе,Сұлтан епе,Sultan-Epe,Султан-упи,Сұлтан үпі	wikipedia=kk:Сұлтан епе жер асты мешіті
+adai-ata	n2697894181	sacred	44.19116	51.88795	Адай ата	Адай-Ата	Adai Ata	Адай ата,Adai-Ata,Адаи ата	osm_alt=n5105402721
+manaty-ata	n1480778270	sacred	44.09831	53.17951	Манаты ата	Святое место Манаты-Ата	Manaty Ata	Манаты-ата,Манаты ата,Manata
+kenty-baba	w369352125	sacred	44.46309	50.99480	Кенті баба	Некрополь Кенты-Баба	Kenty Baba necropolis	Кендибаба,Kentti baba,Кенты баба
+masat-ata	n11968509469	sacred	43.69339	52.88225	Масат ата	Подземная мечеть Масат-Ата	Masat Ata underground mosque	Масат ата,Masat-Ata		approx=1
+makhtum-baba	n11968507369	sacred	44.45684	50.59230	Махтұм баба мешіті	Мечеть Махтум-Баба	Makhtum Baba mosque	Махтум баба		approx=1
+bozzhyra	n4282130412	nature	43.41734	54.14259	Бозжыра	Урочище Бозжыра	Bozzhyra	Бозжира,Босжира,Bozzhyra,Bozjyra,Bozjira,Bozzhira,Боджира,Бозжыра трактісі,Бозджира,Bosjira,Boszhira,Бозжыра шатқалы	ele=287;osm_viewpoints=n5592826763,n5590277323,n6445811905,n4282130413,n5592826839
+bozzhyra-viewpoint	n5592826763	viewpoint	43.45203	54.08757	Бозжыра шолу алаңы	Смотровая площадка Бозжыра	Bozzhyra observation deck	Bosjira observation deck,смотровая Бозжира
+bozzhyra-aurora	w689861263	nature	43.40115	54.09841	Аврора тісі	Зубец Аврора (акульи челюсти)	Aurora tooth	Акульи челюсти,зубец Аврора,Shark jaws
+bozzhyra-shark	w689861264	nature	43.39452	54.09373	Акула тісі	Зубец Акула	Shark tooth	зубец Акула
+tuzbair	n5169606743	nature	44.04983	53.17226	Тұзбайыр	Тузбаир	Tuzbair	Тұзбайьір,Тузбайыр,Tuzbayir,Tuzbaiyr,Тузбаир сор,сор Тұзбайьір	ele=272;osm_info=n11824218491;osm_viewpoints=n6458589385,n11787099369,n6861329787
+sherkala	n3725910223	nature	44.25481	52.00625	Шерқала	Шеркала	Sherkala	Шеркала тау,Şerqala,Sherqala,Шерхала	ele=307;wikipedia=en:Sherkala;osm_cliffs=w210978712
+karagiye	n11890689571	viewpoint	43.56922	51.79735	Қарақия ойысы	Впадина Карагие	Karagiye Depression	Карагие,Қарақия,Karakiya,Батыр впадина	description=Впадина Карагие 132 м ниже уровня моря;wikipedia=ru:Карагие
+torysh	n4844071521	nature	44.32271	51.60023	Торыш	Долина шаровидных конкреций Торыш	Torysh Valley of Balls	Долина шаров,Торыш,Valley of balls,Valley of round stones	osm_alt=n12804546879;wikipedia=ru:Торыш
+ybykty-say	w1376979272	nature	43.93360	51.72546	Ыбықты сайы	Каньон Ыбыкты-Сай	Ybykty Say Canyon	Ыбыкты сай,Ybykty say
+saura-canyon	n5105661924	nature	44.23010	50.80701	Саура шатқалы	Каньон Саура	Saura Canyon	Саура
+manata-canyon	n9764539518	nature	44.10700	53.21410	Манат шатқалы	Каньон Манат	Manata canyon	МанАта,canyon ManAta
+akespe	n11766029169	nature	44.41318	51.60379	Ақеспе	Акеспе	Akespe	Белые скалы
+tamshaly	n8458598398	nature	44.58543	50.58961	Тамшалы	Ущелье Тамшалы	Tamshaly gorge	Тамшалы шатқалы
+tamshaly-spring	n6472056519	water	44.58627	50.59379	Тамшалы бұлағы	Родник Тамшалы	Tamshaly spring
+tyub-karagan	n8458598397	nature	44.59673	50.22948	Түпқараған мүйісі	Мыс Тюб-Караган	Cape Tyub-Karagan	Тюбкараган,Тупкараган
+kaidak	n2615829721	nature	44.67346	53.41385	Қайдақ	Сор Кайдак	Kaidak	Кайдак,Kaydak	wikipedia=ru:Кайдак
+dead-kultuk	n4807082338	nature	45.42139	54.03056	Өлі Қолтық	Мёртвый Култук	Dead Kultuk	Мертвый Култук	wikipedia=ru:Мёртвый Култук
+ustyurt-reserve	w493654755	protected	42.77543	54.26692	Үстірт мемлекеттік табиғи қорығы	Устюртский государственный природный заповедник	Ustyurt Nature Reserve	Устюртский заповедник,Үстірт қорығы,Ustyurt	wikipedia=ru:Устюртский заповедник
+karynzharyk	n7944295885	viewpoint	42.59651	54.29565	Қарынжарық	Карынжарык	Karynzharyk	Карын-Жарык,Karyn Zharyk
+kyzylkup	n13830188677	nature	43.47664	53.80260	Қызылқұп	Кызылкуп	Kyzylkup	Тирамису,Kyzyl-kup
+karakiya-karakol	w577108131	protected	43.39931	51.69333	Қарақия-Қаракөл мемлекеттік табиғи қорықшасы	Каракия-Каракольский государственный природный заказник	Karakiya-Karakol State Nature Sanctuary	Каракия-Каракол	protect_class=4
+kenderli-kayasan	w577144567	protected	42.88000	53.68528	Кендірлі-Қаясан мемлекеттік қорығы аймағы	Кендерли-Каясанская государственная заповедная зона	Kenderly-Kayasan State Reserved Zone	Кендерли,Кендірлі	protect_class=1
+aktau-buzachi	r8765830	protected	44.71015	51.35146	Ақтау-Бозашы республикалық зоологиялық қорықшасы	Актау-Бузачинский заказник	Aktau-Buzachi zoological reserve	Актау-Бузачи
+zhaiyrakty	n5139284550	nature	44.23556	52.08807	Жайрақты	Жайракты	Zhaiyrakty		ele=351
+otpan-tau	n5139284595	nature	44.19160	51.88835	Отпан тау	Гора Отпан	Otpan mountain	Отпан,Otpan	ele=533
+geoglyph-camel	n11781627508	attraction	44.24338	52.11185	Күн түйесі геоглифі	Геоглиф «Солнечный верблюд»	Sun camel geoglyph	Солнечный верблюд
+geoglyph-archar	n11781627512	attraction	44.23537	52.10722	Қасиетті арқар геоглифі	Геоглиф «Священный архар»	Sacred argali geoglyph	Священный архар
+stone-labyrinth	n11781627513	attraction	44.23993	52.09950	Тас лабиринт	Спиральный лабиринт из камней	Spiral stone labyrinth
+nomad-face-lines	n11806554252	attraction	44.25183	52.11302	Көшпенді бет сызықтары	Линии «Лицо кочевника»	Nomad face lines		description=Lines made in the desert. A face & sun. Do not drive on them.
+medieval-cart-tracks	n11846569442	attraction	44.19113	50.85656	Ортағасырлық арба іздері	Колея средневековых повозок	Medieval cart tracks
+shpak-tower	n11956015569	attraction	44.09565	51.89118	Шпак мұнарасы	Башня Шпака	Shpak tower
+gypsum-hills	n4844071323	viewpoint	44.05034	53.21723	Гипс кристалды саз төбелер	Глиняные холмы с кристаллами гипса	Clay hills with gypsum crystals
+sphinx-mountain	n4844071721	attraction	44.03765	53.15394	Сфинкс тауы	Гора-сфинкс	Sphinx mountain
+camel-mountain	n4844071621	attraction	44.40533	51.56423	Түйе тау	Гора в форме верблюда	Camel-shaped mountain
+cretaceous-view	n4844071623	viewpoint	44.04808	53.16799	Бор таулары	Меловые горы, вид на озеро	Chalk mountains lake view
+mosque-17c-torysh	n4693827694	attraction	44.32172	51.60250	XVII ғасыр мешіті	Мечеть XVII века (пещера)	17th-century cave mosque	Cave Mosque XVII
+novoaleksandrovsky-fort	w532780366	attraction	44.90524	53.80944	Новоалександр форты	Новоалександровский форт (ур. Кызылташ)	Novoaleksandrovsky Fort	Кызылташ
+balayuk-cave	n4855500104	nature	42.44660	54.73321	Балаюк үңгірі	Пещера Балаюк	Balayuk cave
+utebai-cave	n4855511218	nature	42.48476	54.64752	Өтебай үңгірі	Пещера Утебай	Utebai cave
+aman-bulak	n4177959454	water	44.16182	51.91464	Аман бұлақ	Родник Аман-Булак	Aman-Bulak spring
+sultan-epe-spring	n9171823171	water	44.47430	51.01461	Сұлтан епе бұлағы	Родник Султан-Эпе	Sultan-Epe spring
+kauyndy-spring	n9588450617	water	42.93260	52.87710	Қауынды Қорғанбай бұлағы	Родник Кауынды Корганбай	Kauyndy Korganbai spring
+onere-spring	n12201173701	water	42.60501	54.15099	Өнере тұзды бұлағы	Солёный родник Онере	Onere salt spring		description=Солёный родник
+well-saiotes-north	n5722363185	water	44.45694	53.80732	Құдық	Старый колодец	Old well		description=An old well with a bucket. The water should be filtered or boiled before drinking.
+well-shopan-ata	n11775373969	water	43.54916	53.39077	Шопан ата құдығы	Колодец у Шопан-Ата	Well at Shopan Ata
+water-shopan-ata	n13713068972	water	43.54724	53.39473	Шопан ата ауыз су	Питьевая вода у Шопан-Ата	Drinking water at Shopan Ata
+water-senek-road	n7721434323	water	43.56750	53.45168	Ауыз су	Питьевая вода (дорога Сенек — Бекет-Ата)	Drinking water (Senek - Beket-Ata road)
+water-manaty	n4844071624	water	44.09806	53.17976	Манаты құдығы	Колодец у Манаты	Well near Manaty
+water-shetpe	n11546068218	water	44.13887	52.16880	Су автоматы	Автомат питьевой воды (Шетпе)	Water vending machine (Shetpe)
+water-beyneu	n11546067555	water	45.32395	55.18813	Су автоматы	Автомат питьевой воды (Бейнеу)	Water vending machine (Beyneu)
+artesian-senek	n4282341131	water	43.35907	53.44187	Артезиан ұңғымасы	Артезианская скважина	Artesian well (near Senek)
+museum-shevchenko	n7817864500	museum	44.50236	50.26454	Тарас Шевченко мемориалдық мұражайы	Мемориальный музей Тараса Шевченко	Taras Shevchenko Memorial Museum	музей Шевченко
+museum-aktau	n4533464225	museum	43.64929	51.15431	Тарихи-өлкетану мұражайы	Мангистауский областной историко-краеведческий музей	Regional history museum (Aktau)	музей Актау
+museum-beyneu	w366288939	museum	45.32317	55.19294	Бейнеу өлкетану мұражайы	Историко-краеведческий музей (Бейнеу)	Local history museum (Beyneu)
+hospital-tupkaragan	w750045782	medical	44.50402	50.28073	Түпқараған орталық ауруханасы	Тупкараганская центральная больница	Tupkaragan central hospital	больница Форт-Шевченко
+hospital-shetpe	w438081957	medical	44.12029	52.17283	Аурухана (Шетпе)	Больница (Шетпе)	Hospital (Shetpe)	Емхана Шетпе
+hospital-munaily	w456958513	medical	43.69416	51.29591	Мұнайлы аудандық орталық ауруханасы	Мунайлинская ЦРБ	Munaily district hospital	ЦРБ Мунайлы
+hospital-beyneu	w366090217	medical	45.32383	55.18328	Аурухана (Бейнеу)	Больница (Бейнеу)	Hospital (Beyneu)
+polyclinic-beyneu	w796724434	medical	45.27727	55.18007	Емхана (Бейнеу)	Поликлиника (Бейнеу)	Polyclinic (Beyneu)
+ambulatory-akzhigit	w800618690	medical	45.03863	55.75357	Амбулатория (Ақжігіт)	Амбулатория (Акжигит)	Outpatient clinic (Akzhigit)
+ambulatory-bautino	w1188792694	medical	44.54223	50.25181	Баутин дәрігерлік амбулаториясы	Баутинская врачебная амбулатория	Bautino outpatient clinic
+hospital-aktau-medgorodok	w415442537	medical	43.63242	51.18597	Медқалашық (Ақтау)	Медгородок (Актау)	Medical campus (Aktau)
+hospital-aktau-bolnichny	w399627135	medical	43.65798	51.16286	Аурухана қалашығы (Ақтау)	Больничный городок (Актау)	Hospital campus (Aktau)
+hospital-zhanaozen-maternity	w1388803035	medical	43.34190	52.86019	Перзентхана (Жаңаөзен)	Роддом (Жанаозен)	Maternity hospital (Zhanaozen)
+hospital-tenge	w399611454	medical	43.26050	52.78127	Аурухана	Больница (южнее Жанаозена)	Hospital (south of Zhanaozen)
+fire-aktau	w399624815	emergency	43.65016	51.17406	№1 мамандандырылған өрт сөндіру бөлімі (ТЖД)	Пожарная часть №1 ДЧС Мангистауской области	Fire station No.1 (DES Mangystau)	ДЧС Актау,пожарная часть Актау
+fire-shetpe	n11910009868	emergency	44.13973	52.15835	Өрт сөндіру бөлімі (Шетпе)	Пожарная часть (Шетпе)	Fire station (Shetpe)
+fire-zhanaozen	w799733989	emergency	43.32916	52.87408	Өрт сөндіру бөлімі (Жаңаөзен)	Пожарная часть (Жанаозен)	Fire station (Zhanaozen)
+police-checkpoint-aktau	n4028328668	emergency	43.74207	51.13749	Бақылау-өткізу бекеті	Пост полиции (КПП) на выезде из Актау	Police checkpoint (Aktau exit)
+police-beyneu	w366286120	emergency	45.32263	55.19350	Аудандық полиция бөлімі (Бейнеу)	РОВД (Бейнеу)	District police (Beyneu)
+police-shetpe	n4297410119	emergency	44.14063	52.16586	Полиция басқармасы (Шетпе)	УВД (Шетпе)	Police department (Shetpe)
+police-kuryk	n6151466104	emergency	43.17692	51.67298	Полиция (Құрық)	Полиция (Курык)	Police (Kuryk)
+guesthouse-nurbayan	n11910009847	lodging	44.14907	52.43764	Нұрбаян	Нурбаян (кемпинг)	Nurbayan camp site	Nurbayan
+guesthouse-kobylandy	n11903892347	lodging	44.15550	52.44751	Қобыланды қонақ үйі	Гостевой дом Кобыланды	Kobylandy guest house
+guesthouse-silk-way	n6968093785	lodging	45.32606	55.19700	Жібек жолы қонақ үйі	Гостиница Шёлковый путь (Бейнеу)	Silk Way hotel (Beyneu)		opening_hours=24/7
+fuel-shetpe-qazaqoil	n2362018783	fuel	44.12372	52.16723	Qazaq Oil (Шетпе)	Qazaq Oil (Шетпе)	Qazaq Oil (Shetpe)		opening_hours=Mo-Su 00:05-23:50;brand=Qazaq Oil
+fuel-beyneu-qazaqoil	n2678737450	fuel	45.30650	55.15586	Qazaq Oil (Бейнеу)	Qazaq Oil (Бейнеу)	Qazaq Oil (Beyneu)		opening_hours=Mo-Su 00:05-23:50;brand=Qazaq Oil;diesel=yes;octane_92=yes
+fuel-taushyk-kmg	n2698040947	fuel	44.29826	51.41930	ҚазМұнайГаз АГЗС Таушық	КазМунайГаз АГЗС Таучик	KazMunayGas LPG Taushyk		opening_hours=24/7;brand=КазМунайГаз;lpg=yes
+fuel-taushyk-kmg2	n4565172097	fuel	44.29840	51.42081	ҚазМұнайГаз (Таушық)	Казмунайгаз (Таучик)	KazMunayGas (Taushyk)		opening_hours=24/7
+fuel-fort-qazaqoil	n2749434725	fuel	44.52445	50.26292	Qazaq Oil (Форт-Шевченко)	Qazaq Oil (Форт-Шевченко)	Qazaq Oil (Fort-Shevchenko)		opening_hours=Mo-Su 00:05-23:50;brand=Qazaq Oil;diesel=yes;octane_92=yes;lpg=yes
+fuel-fort-2	n2698219705	fuel	44.50911	50.27316	ЖҚС (Форт-Шевченко)	АЗС (Форт-Шевченко)	Fuel station (Fort-Shevchenko)
+fuel-aktau-qazaqoil-1	n2929076347	fuel	43.64705	51.16805	Qazaq Oil (Ақтау)	Qazaq Oil (Актау, центр)	Qazaq Oil (Aktau centre)		opening_hours=Mo-Su 00:05-23:50;brand=Qazaq Oil;diesel=yes;octane_92=yes
+fuel-aktau-qazaqoil-2	n4052497293	fuel	43.66051	51.18226	Qazaq Oil (Ақтау)	Qazaq Oil (Актау, север)	Qazaq Oil (Aktau north)		opening_hours=Mo-Su 00:05-23:50;brand=Qazaq Oil;diesel=yes;octane_92=yes;lpg=yes
+fuel-aktau-helios	n4533461774	fuel	43.65555	51.17117	Гелиос (Ақтау)	Гелиос (Актау)	Helios (Aktau)		opening_hours=24/7;brand=Helios
+fuel-aktau-kmg-east	n4052497296	fuel	43.66991	51.24572	ҚазМұнайГаз АГЗС (Ақтау шығысы)	КазМунайГаз АГЗС (восток Актау)	KazMunayGas LPG (Aktau east)		opening_hours=24/7;lpg=yes
+fuel-aktau-sinooil	n11259474201	fuel	43.69839	51.24769	Sinooil (Ақтау)	Sinooil (Актау, трасса)	Sinooil (Aktau highway)		opening_hours=24/7;brand=Sinooil
+fuel-zhanaozen-qazaqoil	n4052441669	fuel	43.35768	52.87319	Qazaq Oil (Жаңаөзен)	Qazaq Oil (Жанаозен)	Qazaq Oil (Zhanaozen)		opening_hours=Mo-Su 00:05-23:50;brand=Qazaq Oil;diesel=yes;octane_92=yes;lpg=yes
+fuel-zhanaozen-sinooil	w359633634	fuel	43.35208	52.81524	Sinooil (Жаңаөзен)	Sinooil (Жанаозен)	Sinooil (Zhanaozen)		opening_hours=24/7;brand=Sinooil
+fuel-zhanaozen-kmg	n3357267976	fuel	43.34224	52.84354	ҚазМұнайГаз АГЗС Өркен	КазМунайГаз АГЗС Оркен	KazMunayGas LPG Orken		opening_hours=24/7;lpg=yes
+fuel-zhetybai-kmg	n4052432422	fuel	43.51845	52.08086	ҚазМұнайГаз АГЗС Жетібай	КазМунайГаз АГЗС Жетыбай	KazMunayGas LPG Zhetybai		opening_hours=24/7;lpg=yes
+fuel-zhetybai-helios	w359634000	fuel	43.51290	52.10249	Helios (Жетібай)	Гелиос (Жетыбай)	Helios (Zhetybai)		brand=Helios
+fuel-mangystau-atbulak	n4350620092	fuel	43.68340	51.31369	Ат Бұлақ	АЗС Ат Булак	At Bulak fuel station
+fuel-kuryk	n2331983780	fuel	43.18585	51.67622	ЖҚС (Құрық)	АЗС (Курык)	Fuel station (Kuryk)
+fuel-kuryk-2	n5983762400	fuel	43.20423	51.67471	ЖҚС (Құрық солтүстігі)	АЗС (Курык, север)	Fuel station (Kuryk north)
+fuel-kyzylsai	n12730311451	fuel	43.43501	53.01599	Қызылсай ЖҚС	АЗС Кызыл-Сай	Kyzyl-Sai fuel station
+fuel-senek	n11292691631	fuel	43.37203	53.37906	ЖҚС (Сенек)	АЗС (Сенек)	Fuel station (Senek)
+fuel-senek-2	w1218753570	fuel	43.37291	53.37598	ЖҚС (Сенек)	АЗС (Сенек, 2)	Fuel station (Senek 2)
+fuel-saiotes	w1068828447	fuel	44.31468	53.56255	ЖҚС (Сайөтес)	АЗС (Сайотес)	Fuel station (Saiotes)
+fuel-akzhigit-bekoil	n3814838091	fuel	45.03611	55.73749	Bek Oil (Ақжігіт)	Bek Oil (Акжигит)	Bek Oil (Akzhigit)
+fuel-sarga	n3814838092	fuel	45.46767	55.05843	ЖҚС (Сарға)	АЗС (Сарга)	Fuel station (Sarga)
+fuel-beyneu-helios	n3814838093	fuel	45.34009	55.17793	Гелиос (Бейнеу)	Гелиос (Бейнеу)	Helios (Beyneu)		brand=Helios
+fuel-beyneu-sinooil	n11259474211	fuel	45.34249	55.17877	Sinooil (Бейнеу)	Sinooil (Бейнеу)	Sinooil (Beyneu)		opening_hours=24/7;brand=Sinooil
+fuel-beyneu-promgaz	n14349882158	fuel	45.36241	55.15761	PromGaz (Бейнеу)	PromGaz (Бейнеу)	PromGaz (Beyneu)
+fuel-borankul	w1245979610	fuel	46.19494	54.45310	ЖҚС (Боранқұл)	АЗС (Боранкул)	Fuel station (Borankul)
+fuel-eset	n12688098002	fuel	45.75745	54.81013	ЖҚС (Есет)	АЗС (Есет)	Fuel station (Eset)
+fuel-akshukur	w785756842	fuel	43.78907	51.06333	ЖҚС (Ақшұқыр)	АЗС (Акшукур)	Fuel station (Akshukur)
+fuel-shetpe-gas	n4052423761	fuel	44.14263	52.18588	ҚазМұнайГаз газ құю	СУВГ газовая заправка (Шетпе)	KazMunayGas LPG (Shetpe)		opening_hours=24/7;lpg=yes

@@ -1,0 +1,28 @@
+{
+ "n": 42,
+ "by_lang": {
+  "kk": {
+   "n": 14,
+   "accuracy": 1.0,
+   "mean_score": 1.0,
+   "minus2": 0
+  },
+  "ru": {
+   "n": 14,
+   "accuracy": 1.0,
+   "mean_score": 1.0,
+   "minus2": 0
+  },
+  "en": {
+   "n": 14,
+   "accuracy": 1.0,
+   "mean_score": 1.0,
+   "minus2": 0
+  }
+ },
+ "errors": [],
+ "accuracy": 1.0,
+ "mean_score": 1.0,
+ "refusal_recall": 1.0,
+ "false_refusal_rate": 0.0
+}
