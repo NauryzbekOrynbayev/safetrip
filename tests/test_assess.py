@@ -393,3 +393,38 @@ def test_same_code_place_day_counted_once():
     t["days"][0]["nodes"] = ["A", "B", "A", "B"]
     r = assess_trip(t, g)
     assert keys(r) == [("T-X", "wind_dust", "w", 1), ("T-X", "wind_dust", "w2", 1)]
+
+
+# ------------------------------------------------------------------ safe alternative (optional function, brief 4.1)
+def _alt_trip(rain):
+    t = copy.deepcopy(T001)
+    t["trip_id"] = "T-ALT"
+    t["vehicle"]["fuel_fraction"] = 1.0
+    t["weather"]["rain_72h_mm"] = rain
+    return t
+
+
+G_ALT = graph(edge("A-B", "A", "B", 60), edge("B-C", "B", "C", 30, sor=True),
+              edge("B-D", "B", "D", 25), edge("D-C", "D", "C", 20))
+
+
+def test_safe_alternative_goes_around_wet_sor():
+    r = assess_trip(_alt_trip(6), G_ALT)
+    assert r["risk"] == "red" and codes(r) == ["sor_wet"]
+    alt = r["safe_alternative"]
+    assert alt["risk"] == "green" and alt["removed"] == ["sor_wet"] and alt["added"] == []
+    assert alt["avoided_edges"] == ["B-C"] and alt["segments"][0]["edges"] == ["A-B", "B-D", "D-C"]
+    assert alt["extra_km"] == 15 and alt["distance_km"] == 105
+
+
+def test_no_alternative_when_route_is_dry_or_detour_impossible():
+    assert "safe_alternative" not in assess_trip(_alt_trip(5), G_ALT)        # nothing to avoid
+    assert "safe_alternative" not in assess_trip(T001, G_T001)               # fuel_gap is not tied to one road piece
+    only = graph(edge("A-B", "A", "B", 60), edge("B-C", "B", "C", 30, sor=True))
+    assert "safe_alternative" not in assess_trip(_alt_trip(6), only)          # no other way in
+
+
+def test_alternative_does_not_change_the_main_result():
+    with_alt = assess_trip(_alt_trip(6), G_ALT)
+    plain = assess_trip(_alt_trip(6), graph(edge("A-B", "A", "B", 60), edge("B-C", "B", "C", 30, sor=True)))
+    assert with_alt["segments"] == plain["segments"] and with_alt["factors"] == plain["factors"]

@@ -231,7 +231,56 @@ class WeatherView:
         return num(_first(self.base, *keys))
 
 
+# Factors tied to one road piece. A safe alternative routes around these pieces (brief 4.1, optional function).
+EDGE_CODES = ("sor_wet", "vehicle_mismatch", "single_vehicle_offroad", "wind_dust")
+RISK_RANK = {"green": 0, "yellow": 1, "red": 2}
+ALT_ROUNDS = 4
+ALT_MAX_EXTRA = 1.5
+
+
 def assess_trip(trip: dict, graph: Graph, cliffs=None) -> dict:
+    """Assessment by the brief's rules, plus `safe_alternative` when a longer route lowers the risk level."""
+    out = _assess(trip, graph, cliffs)
+    alt = safe_alternative(trip, graph, cliffs, out)
+    if alt:
+        out["safe_alternative"] = alt
+    return out
+
+
+def safe_alternative(trip: dict, graph: Graph, cliffs, base: dict):
+    """Re-route the same mandatory points around road pieces that raised a factor, a few rounds, and keep the
+    result only if the trip's level becomes strictly lower. The detour is checked by the same rules, so a new
+    problem on it (fuel, no coverage, sunset) counts against it."""
+    if base.get("status") != "ok" or base.get("risk") not in ("red", "yellow"):
+        return None
+    avoid = set()
+    cur = base
+    best = None
+    for _ in range(ALT_ROUNDS):
+        new = {f["segment"] for f in cur["factors"] if f["code"] in EDGE_CODES} - avoid
+        if not new:
+            break
+        avoid |= new
+        cur = _assess(trip, graph, cliffs, frozenset(avoid))
+        if cur.get("status") != "ok":
+            break
+        if RISK_RANK[cur["risk"]] < RISK_RANK[base["risk"]]:
+            # a detour longer than half the trip is a different trip, not a safer variant of this one
+            if cur["calc"]["route"]["distance_km"] <= ALT_MAX_EXTRA * base["calc"]["route"]["distance_km"]:
+                best = cur
+            break
+    if best is None:
+        return None
+    b, a = base["calc"]["route"], best["calc"]["route"]
+    bc, ac = {f["code"] for f in base["factors"]}, {f["code"] for f in best["factors"]}
+    return {"risk": best["risk"], "distance_km": a["distance_km"], "drive_min": a["drive_min"],
+            "extra_km": r1(a["distance_km"] - b["distance_km"]), "extra_min": a["drive_min"] - b["drive_min"],
+            "arrive_at": a["arrive_at"], "avoided_edges": sorted(avoid),
+            "removed": [c for c in sorted(bc - ac)], "added": [c for c in sorted(ac - bc)],
+            "segments": [{"id": sg["id"], "day": sg["day"], "edges": sg["edges"]} for sg in best["segments"]]}
+
+
+def _assess(trip: dict, graph: Graph, cliffs=None, avoid=frozenset()) -> dict:
     tid = str(trip.get("trip_id", ""))
     res = Result(tid)
     if not tid:
@@ -302,7 +351,7 @@ def assess_trip(trip: dict, graph: Graph, cliffs=None) -> dict:
         for a, b in zip(nodes, nodes[1:]):
             leg_id = f"{a}-{b}"
             try:
-                path = graph.shortest_path(a, b)
+                path = graph.shortest_path(a, b, avoid)
             except GraphError as exc:
                 res.need(f"route {a}->{b} ({exc})")
                 continue

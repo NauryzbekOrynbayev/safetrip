@@ -154,9 +154,9 @@ class Graph:
             self._add_edge_feature(rev)
 
     # ------------------------------------------------------------------ routing
-    def shortest_path(self, src: str, dst: str) -> list[Edge]:
+    def shortest_path(self, src: str, dst: str, avoid=frozenset()) -> list[Edge]:
         """Shortest directed path by length; ties broken by the lexicographically
-        smallest sequence of edge IDs (brief 4.1)."""
+        smallest sequence of edge IDs (brief 4.1). Edges in `avoid` are skipped (safe alternative only)."""
         if src not in self.nodes and src not in self.out:
             raise GraphError(f"unknown node {src}")
         if dst not in self.nodes:
@@ -174,6 +174,8 @@ class Graph:
             if u == dst:
                 break
             for e in self.out.get(u, ()):
+                if e.id in avoid:
+                    continue
                 nd = d + e.length_km
                 npath = path + (e.id,)
                 old = best.get(e.dst)

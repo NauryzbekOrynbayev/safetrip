@@ -88,7 +88,7 @@ const TX = {
     todo_n: (d, n) => `Что сделать: ${d} из ${n}`, arr_on: (d) => `прибытие ${d}`, call: "Позвонить", dt_note: "Если к этому времени вы не выйдете на связь, близкие поймут, что нужна помощь.", earlier: "Раньше", later: "Позже", date_l: "День", time_l: "Время",
     more_h: "Подробнее", p_leave: "План для визит-центра", p_leave_sub: "Текст для гида или родных", leave_rule: "Если мы не вышли на связь к этому времени, звоните 112.", leave_note: "Оставьте этот текст тому, кто остаётся на связи: гиду, родным или в визит-центре.", leave_copied: "План скопирован", leave_copy: "Скопировать план", leave_open: (d, n) => `Меры: сделано ${d} из ${n}`, first_do: "Что сделать:", p_days: "Маршрут по дням", p_cond: "Машина, группа и погода", p_sms: "Сообщение спасателям", p_sms_sub: "Место, люди, вода, что случилось", stops_n: (n) => `${n} ${plural(n, ["точка", "точки", "точек"])}`, pv_people: (n) => `${n} ${plural(n, ["человек", "человека", "человек"])}`, map_show: "Показать на карте", tab_plan: "Маршрут", tab_ask: "Помощник", tab_sos: "SOS", done: "Готово", close: "Закрыть", back: "Назад",
     routes: "Маршруты", ready_routes: "Готовые маршруты", my_route: "Свой маршрут", my_route_off: "В офлайн-версии на ноутбуке: превью показывает только готовые расчёты", my_route_sub: "Соберите маршрут из точек на карте", scenarios: "сценария",
-    search: "Поиск", risk_red: "Высокий риск", risk_yellow: "Средний риск", risk_green: "Низкий риск", risk_insufficient_data: "Не хватает данных",
+    search: "Поиск", alt_h: "Безопаснее", alt_title: (lv) => `Объезд: ${lv.toLowerCase()}`, alt_sub: (more, names) => `${more}. Не будет: ${names}.`, alt_added: (names) => `Зато появится: ${names}.`, alt_show: "На карте", alt_hide: "Скрыть", alt_note: "Те же точки, путь в обход участков с проблемами. Объезд проверен по тем же правилам.", risk_red: "Высокий риск", risk_yellow: "Средний риск", risk_green: "Низкий риск", risk_insufficient_data: "Не хватает данных",
     by_road: "по дорогам", driving: "за рулём", arrival: "прибытие", how_calc: "Как посчитано", updated: "Пересчитано по новым условиям",
     no_risk: "Опасных факторов по правилам не найдено.", sacred_hint: "На маршруте святые места: правила посещения ниже.",
     combo_red: "Нет связи и одна машина на бездорожье: вместе это высокий риск.",
@@ -149,7 +149,7 @@ const TX = {
     todo_n: (d, n) => `Не істеу керек: ${n} ішінен ${d}`, arr_on: (d) => `жету ${d}`, call: "Қоңырау шалу", dt_note: "Осы уақытқа дейін хабарласпасаңыз, жақындарыңыз көмек керек екенін түсінеді.", earlier: "Ертерек", later: "Кейінірек", date_l: "Күн", time_l: "Уақыт",
     more_h: "Толығырақ", p_leave: "Визит-орталыққа арналған жоспар", p_leave_sub: "Гидке немесе туыстарға арналған мәтін", leave_rule: "Осы уақытқа дейін байланысқа шықпасақ, 112-ге қоңырау шалыңыз.", leave_note: "Бұл мәтінді байланыста қалатын адамға қалдырыңыз: гидке, туыстарыңызға немесе визит-орталыққа.", leave_copied: "Жоспар көшірілді", leave_copy: "Жоспарды көшіру", leave_open: (d, n) => `Шаралар: ${n} ішінен ${d} орындалды`, first_do: "Не істеу керек:", p_days: "Күн бойынша маршрут", p_cond: "Көлік, топ және ауа райы", p_sms: "Құтқарушыларға хабарлама", p_sms_sub: "Орын, адамдар, су, не болды", stops_n: (n) => `${n} нүкте`, pv_people: (n) => `${n} адам`, map_show: "Картадан көрсету", tab_plan: "Маршрут", tab_ask: "Көмекші", tab_sos: "SOS", done: "Дайын", close: "Жабу", back: "Артқа",
     routes: "Маршруттар", ready_routes: "Дайын маршруттар", my_route: "Өз маршрутым", my_route_off: "Ноутбуктағы офлайн нұсқада: превью тек дайын есептерді көрсетеді", my_route_sub: "Картадағы нүктелерден маршрут құрыңыз", scenarios: "сценарий",
-    search: "Іздеу", risk_red: "Жоғары қауіп", risk_yellow: "Орташа қауіп", risk_green: "Төмен қауіп", risk_insufficient_data: "Деректер жетпейді",
+    search: "Іздеу", alt_h: "Қауіпсіздеу", alt_title: (lv) => `Айналма жол: ${lv.toLowerCase()}`, alt_sub: (more, names) => `${more}. Болмайды: ${names}.`, alt_added: (names) => `Есесіне пайда болады: ${names}.`, alt_show: "Картада", alt_hide: "Жасыру", alt_note: "Сол нүктелер, жол қиын учаскелерді айналып өтеді. Айналма жол сол ережелермен тексерілген.", risk_red: "Жоғары қауіп", risk_yellow: "Орташа қауіп", risk_green: "Төмен қауіп", risk_insufficient_data: "Деректер жетпейді",
     by_road: "жол бойынша", driving: "рульде", arrival: "жету", how_calc: "Қалай есептелді", updated: "Жаңа шарттармен қайта есептелді",
     no_risk: "Ережелер бойынша қауіп факторлары табылмады.", sacred_hint: "Маршрутта киелі орындар бар: келу ережелері төменде.",
     combo_red: "Байланыс жоқ және жолсыз жерде бір көлік: бірге бұл жоғары қауіп.",
@@ -210,7 +210,7 @@ const TX = {
     todo_n: (d, n) => `What to do: ${d} of ${n}`, arr_on: (d) => `arrival ${d}`, call: "Call", dt_note: "If you are not in touch by then, your relatives will know you need help.", earlier: "Earlier", later: "Later", date_l: "Day", time_l: "Time",
     more_h: "Details", p_leave: "Plan for the visit centre", p_leave_sub: "Text for a guide or family", leave_rule: "If we have not been in touch by this time, call 112.", leave_note: "Leave this text with someone who stays in touch: a guide, family or the visit centre.", leave_copied: "Plan copied", leave_copy: "Copy plan", leave_open: (d, n) => `Measures: ${d} of ${n} done`, first_do: "What to do:", p_days: "Day by day", p_cond: "Car, group and weather", p_sms: "Message for rescuers", p_sms_sub: "Place, people, water, what happened", stops_n: (n) => `${n} ${n === 1 ? "stop" : "stops"}`, pv_people: (n) => `${n} ${n === 1 ? "person" : "people"}`, map_show: "Show on map", tab_plan: "Route", tab_ask: "Assistant", tab_sos: "SOS", done: "Done", close: "Close", back: "Back",
     routes: "Routes", ready_routes: "Ready-made routes", my_route: "My own route", my_route_off: "In the offline app on a laptop: this preview only shows precomputed results", my_route_sub: "Build a route from points on the map", scenarios: "scenarios",
-    search: "Search", risk_red: "High risk", risk_yellow: "Medium risk", risk_green: "Low risk", risk_insufficient_data: "Not enough data",
+    search: "Search", alt_h: "Safer option", alt_title: (lv) => `Detour: ${lv.toLowerCase()}`, alt_sub: (more, names) => `${more}. Avoids: ${names}.`, alt_added: (names) => `But adds: ${names}.`, alt_show: "Show on map", alt_hide: "Hide", alt_note: "Same stops, a path around the problem sections. The detour is checked by the same rules.", risk_red: "High risk", risk_yellow: "Medium risk", risk_green: "Low risk", risk_insufficient_data: "Not enough data",
     by_road: "by road", driving: "driving", arrival: "arrival", how_calc: "How it was calculated", updated: "Recalculated for the new conditions",
     no_risk: "No risk factors found by the rules.", sacred_hint: "There are sacred sites on the route: visiting rules below.",
     combo_red: "No signal and a single vehicle off-road: together this is high risk.",
@@ -629,9 +629,30 @@ function renderFactors(box, r) {
         all ? h("span", { class: "done-ic", html: svg("check", 16, 3) }) : h("span", { class: `tag ${col === "red" ? "red" : "orange"}` }, t(col === "red" ? "sev_red" : "sev_yellow")), ico("chev", 15, 2.6)));
     });
     box.append(grp);
+    renderAlt(box, r);
   } else if (r.risk === "green") {
     box.append(h("div", { class: "sec-h" }, h("h2", {}, t("what_wrong"))), h("div", { class: "group" }, h("div", { class: "empty-ok" }, h("span", { class: "tile t-green", html: svg("check", 18, 2.6) }), h("span", {}, t("no_risk")))));
   }
+}
+// safer variant of the same trip: same points, around the road pieces that raised a factor (computed by the engine)
+function renderAlt(box, r) {
+  const a = r.safe_alternative; if (!a) { S.showAlt = false; return; }
+  const names = a.removed.map((c) => (t("f")[c] || c).toLowerCase()).join(", ");
+  const more = [`+${fmtKm(a.extra_km)}`, a.extra_min > 0 ? `+${fmtDur(a.extra_min)}` : null].filter(Boolean).join(", ");
+  box.append(h("div", { class: "sec-h" }, h("h2", {}, t("alt_h"))));
+  box.append(h("div", { class: "group" },
+    h("button", { class: "row with-ic alt-row" + (S.showAlt ? " on" : ""), id: "alt-row", "aria-pressed": String(!!S.showAlt), onclick: () => { S.showAlt = !S.showAlt; drawMap(); if (S.showAlt) fitAlt(); renderPlan(); } },
+      h("span", { class: "tile t-green", html: svg("route", 20, 2), style: { alignSelf: "flex-start", marginTop: "11px" } }),
+      h("span", { class: "grow" }, h("span", { class: "title" }, t("alt_title")(t("risk_" + a.risk))),
+        h("span", { class: "subt" }, t("alt_sub")(more, names)),
+        a.added.length ? h("span", { class: "subt" }, t("alt_added")(a.added.map((c) => (t("f")[c] || c).toLowerCase()).join(", "))) : null),
+      h("span", { class: "link alt-show" }, S.showAlt ? t("alt_hide") : t("alt_show")))));
+  box.append(h("p", { class: "caption" }, t("alt_note")));
+}
+function altEdges() { return S.showAlt && S.result?.safe_alternative ? S.result.safe_alternative.segments.flatMap((s) => s.edges) : []; }
+function fitAlt() {
+  const cs = altEdges().concat(routeEdges()).map((id) => S.edges[edgeKey(id)]).filter(Boolean).flat(); if (!cs.length) return;
+  const xs = cs.map((c) => c[0]), ys = cs.map((c) => c[1]); fitBounds([[Math.min(...xs) - .04, Math.min(...ys) - .04], [Math.max(...xs) + .04, Math.max(...ys) + .04]]);
 }
 function renderSacred(box) {
   const sac = S.groups.filter((g) => g.code === "sacred_site_rules");
@@ -1356,6 +1377,11 @@ function drawMap() {
     const col = (FMETA[g.code] || [])[1] === "red" ? "var(--red)" : "var(--orange)"; const on = S.sel === i; if (!on) return;
     M.g.hl.append(sv("path", { d: edgesD(g.edges), stroke: col, "stroke-width": on ? 6.5 : 5.5, ...vec }));
   });
+  const alt = altEdges();
+  if (alt.length) {
+    const d = edgesD(alt);
+    M.g.hl.append(sv("path", { d, stroke: "#fff", "stroke-width": 8, ...vec }), sv("path", { d, stroke: "var(--green)", "stroke-width": 5, "stroke-dasharray": "2 9", ...vec, "stroke-linecap": "round" }));
+  }
   // put highlights above the route
   M.g.route.after(M.g.hl);
   drawScreen();

@@ -39,6 +39,7 @@
   }
   function fmtDt(ms) { const s = Math.floor(ms / 1000) * 1000; return new Date(s + TZ_MS).toISOString().slice(0, 19) + "+05:00"; }
   const asTrue = (v) => v === true || v === 1 || (typeof v === "string" && ["true", "yes", "1"].includes(v.toLowerCase()));
+  const cmpStr = (a, b) => (a < b ? -1 : a > b ? 1 : 0);
   function cmpPath(a, b) { const n = Math.min(a.length, b.length); for (let i = 0; i < n; i++) { if (a[i] < b[i]) return -1; if (a[i] > b[i]) return 1; } return a.length - b.length; }
 
   // ---------------------------------------------------------------- graph
@@ -59,7 +60,7 @@
   function less(a, b) { if (a[0] !== b[0]) return a[0] < b[0]; const c = cmpPath(a[1], b[1]); if (c) return c < 0; return a[2] < b[2]; }
   function push(h, x) { h.push(x); let i = h.length - 1; while (i > 0) { const p = (i - 1) >> 1; if (!less(h[i], h[p])) break; [h[i], h[p]] = [h[p], h[i]]; i = p; } }
   function pop(h) { const top = h[0], last = h.pop(); if (h.length) { h[0] = last; let i = 0; for (;;) { const l = 2 * i + 1, r = l + 1; let m = i; if (l < h.length && less(h[l], h[m])) m = l; if (r < h.length && less(h[r], h[m])) m = r; if (m === i) break; [h[i], h[m]] = [h[m], h[i]]; i = m; } } return top; }
-  Graph.prototype.shortestPath = function (src, dst) {
+  Graph.prototype.shortestPath = function (src, dst, avoid) {
     if (!(src in this.nodes) && !(src in this.out)) throw new Error(`unknown node ${src}`);
     if (!(dst in this.nodes)) throw new Error(`unknown node ${dst}`);
     if (src === dst) return [];
@@ -69,6 +70,7 @@
       if (!cur || round9(d) !== round9(cur[0]) || cmpPath(path, cur[1]) !== 0) continue;
       if (u === dst) break;
       for (const e of this.out[u] || []) {
+        if (avoid && avoid.has(e.id)) continue;
         const nd = d + e.length_km, np = path.concat(e.id), old = best.get(e.dst);
         if (!old || round9(nd) < round9(old[0]) || (round9(nd) === round9(old[0]) && cmpPath(np, old[1]) < 0)) { best.set(e.dst, [nd, np]); push(heap, [round9(nd), np, e.dst]); }
       }
@@ -145,7 +147,34 @@
   }
 
   // ---------------------------------------------------------------- assess
+  // safe alternative (optional function of brief 4.1): same points, around road pieces that raised a factor
+  const EDGE_CODES = new Set(["sor_wet", "vehicle_mismatch", "single_vehicle_offroad", "wind_dust"]);
+  const RISK_RANK = { green: 0, yellow: 1, red: 2 }, ALT_ROUNDS = 4, ALT_MAX_EXTRA = 1.5;
   function assess(trip, G, mitCatalog) {
+    const out = assessCore(JSON.parse(JSON.stringify(trip)), G, mitCatalog);
+    const alt = safeAlternative(trip, G, mitCatalog, out);
+    if (alt) out.safe_alternative = alt;
+    return out;
+  }
+  function safeAlternative(trip, G, cat, base) {
+    if (base.status !== "ok" || !(base.risk in { red: 1, yellow: 1 })) return null;
+    const avoid = new Set(); let cur = base, best = null;
+    for (let k = 0; k < ALT_ROUNDS; k++) {
+      const fresh = cur.factors.filter((f) => EDGE_CODES.has(f.code) && !avoid.has(f.segment)).map((f) => f.segment);
+      if (!fresh.length) break;
+      fresh.forEach((x) => avoid.add(x));
+      cur = assessCore(JSON.parse(JSON.stringify(trip)), G, cat, avoid);
+      if (cur.status !== "ok") break;
+      if (RISK_RANK[cur.risk] < RISK_RANK[base.risk]) { if (cur.calc.route.distance_km <= ALT_MAX_EXTRA * base.calc.route.distance_km) best = cur; break; }
+    }
+    if (!best) return null;
+    const b = base.calc.route, a = best.calc.route;
+    const bc = new Set(base.factors.map((f) => f.code)), ac = new Set(best.factors.map((f) => f.code));
+    return { risk: best.risk, distance_km: a.distance_km, drive_min: a.drive_min, extra_km: r1(a.distance_km - b.distance_km), extra_min: a.drive_min - b.drive_min,
+      arrive_at: a.arrive_at, avoided_edges: [...avoid].sort(cmpStr), removed: [...bc].filter((c) => !ac.has(c)).sort(cmpStr), added: [...ac].filter((c) => !bc.has(c)).sort(cmpStr),
+      segments: best.segments.map((sg) => ({ id: sg.id, day: sg.day, edges: sg.edges })) };
+  }
+  function assessCore(trip, G, mitCatalog, avoid) {
     const tid = String(trip.trip_id ?? ""); const res = new Result(tid);
     if (!tid) res.need("trip_id");
     const days = [...(trip.days || [])].sort((a, b) => (+a.day || 0) - (+b.day || 0));
@@ -174,7 +203,7 @@
       for (const st of stops) if (st[0] === nodes[0] && st[1] != null) { t += st[1] * 60e3; st[1] = null; break; }
       for (let i = 0; i + 1 < nodes.length; i++) {
         const a = nodes[i], b = nodes[i + 1], leg = `${a}-${b}`; let path;
-        try { path = G.shortestPath(a, b); } catch (exc) { res.need(`route ${a}->${b} (${exc.message})`); continue; }
+        try { path = G.shortestPath(a, b, avoid); } catch (exc) { res.need(`route ${a}->${b} (${exc.message})`); continue; }
         const depart = t;
         path.forEach((e, k) => {
           const tin = t; t += e.drive_min * 60e3; drive += e.drive_min;

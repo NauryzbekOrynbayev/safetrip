@@ -854,6 +854,8 @@ button:disabled, button:disabled * { cursor: default; }
 /* a closed sheet is out of reach: no Tab focus, no screen reader, no stray taps */
 .sheet:not(.open) { visibility: hidden; transition: opacity .2s, transform .2s, visibility 0s .2s; }
 .sheet.open { visibility: visible; }
+.alt-row .alt-show { font-size: 15px; align-self: center; white-space: nowrap; }
+.alt-row.on { background: color-mix(in srgb, var(--green) 7%, transparent); }
 /* chat tools */
 .ctx-bar { display: flex; align-items: center; gap: 6px; }
 .ctx-bar .ctx { flex: 1; min-width: 0; }

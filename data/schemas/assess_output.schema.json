@@ -3,16 +3,175 @@
   "$id": "https://safetrip.local/schemas/assess_output.schema.json",
   "title": "Result of safetrip assess (one JSONL line)",
   "type": "object",
-  "required": ["trip_id", "risk", "segments", "factors", "mitigations"],
+  "required": [
+    "trip_id",
+    "risk",
+    "segments",
+    "factors",
+    "mitigations"
+  ],
   "properties": {
-    "trip_id": {"type": "string"},
-    "risk": {"enum": ["red", "yellow", "green", "insufficient_data"]},
-    "status": {"enum": ["ok", "insufficient_data", "error"]},
-    "missing": {"type": "array", "items": {"type": "string"}},
-    "segments": {"type": "array", "items": {"type": "object", "required": ["id", "distance_km", "drive_min"]}},
-    "factors": {"type": "array", "items": {"type": "object", "required": ["code", "segment", "day", "evidence"],
-      "properties": {"code": {"enum": ["fuel_gap", "no_coverage_long", "sor_wet", "after_sunset", "heat_water", "single_vehicle_offroad", "vehicle_mismatch", "long_drive", "wind_dust", "cliff_camp", "permit_required", "sacred_site_rules"]}}}},
-    "mitigations": {"type": "array", "items": {"type": "object", "required": ["code"]}},
-    "summary_ru": {"type": "string"}, "summary_kk": {"type": "string"}, "summary_en": {"type": "string"}
+    "trip_id": {
+      "type": "string"
+    },
+    "risk": {
+      "enum": [
+        "red",
+        "yellow",
+        "green",
+        "insufficient_data"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "insufficient_data",
+        "error"
+      ]
+    },
+    "missing": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "distance_km",
+          "drive_min"
+        ]
+      }
+    },
+    "factors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "segment",
+          "day",
+          "evidence"
+        ],
+        "properties": {
+          "code": {
+            "enum": [
+              "fuel_gap",
+              "no_coverage_long",
+              "sor_wet",
+              "after_sunset",
+              "heat_water",
+              "single_vehicle_offroad",
+              "vehicle_mismatch",
+              "long_drive",
+              "wind_dust",
+              "cliff_camp",
+              "permit_required",
+              "sacred_site_rules"
+            ]
+          }
+        }
+      }
+    },
+    "mitigations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "code"
+        ]
+      }
+    },
+    "summary_ru": {
+      "type": "string"
+    },
+    "summary_kk": {
+      "type": "string"
+    },
+    "summary_en": {
+      "type": "string"
+    },
+    "safe_alternative": {
+      "type": "object",
+      "description": "Optional (brief 4.1): same mandatory points routed around road pieces that raised sor_wet, vehicle_mismatch, single_vehicle_offroad or wind_dust; present only when the detour lowers the level and is at most 1.5x the distance.",
+      "required": [
+        "risk",
+        "distance_km",
+        "drive_min",
+        "extra_km",
+        "extra_min",
+        "avoided_edges",
+        "removed",
+        "added",
+        "segments"
+      ],
+      "properties": {
+        "risk": {
+          "enum": [
+            "green",
+            "yellow"
+          ]
+        },
+        "distance_km": {
+          "type": "number"
+        },
+        "drive_min": {
+          "type": "integer"
+        },
+        "extra_km": {
+          "type": "number"
+        },
+        "extra_min": {
+          "type": "integer"
+        },
+        "arrive_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "avoided_edges": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "removed": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "added": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "segments": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "day": {
+                "type": "integer"
+              },
+              "edges": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
   }
 }
