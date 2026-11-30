@@ -10,7 +10,7 @@ const T0 = Date.now(); const log = (m) => console.log(((Date.now() - T0) / 1000)
 
 (async () => {
   const b = await chromium.launch();
-  const ctx = await b.newContext({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1.5, locale: 'ru-RU', timezoneId: 'Asia/Aqtau' });
+  const ctx = await b.newContext({ viewport: { width: 1728, height: 972 }, deviceScaleFactor: 1920 / 1728, locale: 'ru-RU', timezoneId: 'Asia/Aqtau' });
   await ctx.addInitScript(() => { try { if (location.port === '8080' && !sessionStorage.getItem('__i')) { localStorage.clear(); sessionStorage.setItem('__i', '1'); } } catch (e) {} });
   let outside = 0;
   await ctx.route('**/*', (r) => { const u = r.request().url(); if (u.startsWith(APP) || u.startsWith('file://') || u.startsWith('data:') || u.startsWith('about:')) return r.continue(); outside++; log('BLOCKED ' + u); return r.abort(); });
@@ -44,14 +44,14 @@ const T0 = Date.now(); const log = (m) => console.log(((Date.now() - T0) / 1000)
   await cap('Маршрут', 'Паломнический маршрут: 2 дня, 4 человека, 2 машины.', 'Риск средний: 180 км подряд без связи.'); await wait(3800); await snap('route');
   await tap('#pane-plan .factor', 900);
   await cap('Причина и мера', 'Нажимаем на проблему: число, участок и что сделать до выезда.', ''); await wait(1600); await snap('factor');
-  await tap('#f-map', 2400); await snap('fmap');
+  await tap('#f-map', 300); await sheet('mid'); await wait(2000); await snap('fmap');
   await sheet('full');
   await tap('#pane-plan .check', 900);
   await cap('Причина и мера', 'Каждая мера привязана к правилу и участку.', 'Отмечаем то, что уже сделано.'); await wait(2000); await snap('check');
   await tap('#page-back', 900);
 
   // 2. change a condition
-  await tap('#go-cond', 900);
+  await tap('#go-cond', 900); await snap('gocond');
   await cap('Условия', 'Меняем условие: едем одной машиной.', ''); await wait(1000);
   const vehRow = f.locator('#pane-plan .row', { hasText: 'Машин в группе' }).first();
   await tap(vehRow.locator('button[aria-label="−"]'), 1300); await snap('cond');
