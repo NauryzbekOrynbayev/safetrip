@@ -12,3 +12,7 @@ APP=http://<container-ip>:8080/ node tools/demo_video/record.js   # frames -> /t
 ```
 
 Frames are assembled into an H.264 MP4 with ffmpeg (concat demuxer with the real frame timestamps).
+
+## Вступление (24 с)
+
+`intro/intro.html`: нарисованные сцены (Актау, Бозжыра, сор Тузбаир, Бекет‑Ата), солнце и затем гроза. Кадры строит `intro/render.js` (функция `render(t)`, 30 кадров/с). Склейка: `ffmpeg -framerate 30 -i frames/%05d.jpg intro.mp4`, затем concat с демо. Всё нарисовано в коде, чужие видео и картинки не используются.

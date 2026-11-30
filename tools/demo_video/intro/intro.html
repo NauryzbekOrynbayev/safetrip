@@ -1,0 +1,218 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>SafeTrip intro</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000;font-family:Inter,system-ui,sans-serif}
+.layer{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.wide{width:7000px}
+svg{display:block}
+#cap{position:absolute;left:50%;bottom:44px;transform:translateX(-50%);padding:14px 30px;border-radius:16px;background:rgba(20,20,24,.82);color:#fff;font:500 30px/1.35 Inter,sans-serif;letter-spacing:-.01em;white-space:nowrap}
+#net{position:absolute;right:56px;top:44px;display:flex;align-items:center;gap:14px;padding:12px 22px;border-radius:16px;background:rgba(20,20,24,.78);color:#fff;font:600 26px Inter,sans-serif}
+#end{background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;color:#1c1c1e}
+#end .logo{width:150px;height:150px;border-radius:36px;background:#007aff;display:grid;place-items:center}
+#end h1{font:700 104px/1 Inter,sans-serif;letter-spacing:-.035em}
+#end p{font:500 40px/1.3 Inter,sans-serif;color:#3a3a3c;letter-spacing:-.015em;text-align:center}
+#end .chips{display:flex;gap:16px;margin-top:10px}
+#end .chips span{font:600 28px Inter,sans-serif;padding:14px 28px;border-radius:999px;background:#f2f2f7;color:#1c1c1e}
+#end .chips span b{color:#34c759}
+#end small{font:500 26px Inter,sans-serif;color:#8e8e93;margin-top:6px}
+.lbl{font:600 30px Inter,sans-serif}
+</style></head><body>
+<div class="layer" id="sky"><svg width="1920" height="1080"><defs>
+ <linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5DAFE8"/><stop offset=".62" stop-color="#C6E5F7"/></linearGradient>
+ <linearGradient id="gst" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#242A33"/><stop offset=".62" stop-color="#5E6671"/></linearGradient>
+ <radialGradient id="sunglow"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".9"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="1920" height="1080" fill="url(#gs)"/>
+ <g id="sun"><circle cx="1560" cy="190" r="190" fill="url(#sunglow)"/><circle cx="1560" cy="190" r="72" fill="#FFD45C"/></g>
+ <rect id="skyst" width="1920" height="1080" fill="url(#gst)" opacity="0"/>
+</svg></div>
+
+<!-- far layer: city, sea, mesas, cliffs (moves at .8 of the camera) -->
+<div class="layer wide" id="far"><svg width="7000" height="1080" id="farsvg"><defs>
+ <clipPath id="cMesa"><path d="M1650 642 L1720 470 L1800 446 L2980 446 L3060 490 L3120 642Z"/></clipPath>
+ <clipPath id="cF1"><path d="M2240 642 L2300 430 L2345 300 L2372 222 L2396 226 L2425 330 L2470 460 L2520 642Z"/></clipPath>
+ <clipPath id="cF2"><path d="M2520 642 L2570 470 L2606 340 L2632 262 L2654 266 L2680 360 L2730 642Z"/></clipPath>
+ <clipPath id="cTuz"><path d="M2900 642 L2930 560 L2990 528 L3080 536 L3150 512 L3260 520 L3340 500 L3450 516 L3540 540 L3620 642Z"/></clipPath>
+ <clipPath id="cBek"><path d="M3720 642 L3760 470 L3820 420 L3960 400 L4100 396 L4260 410 L4380 440 L4460 520 L4520 642Z"/></clipPath>
+ <pattern id="strata" width="40" height="64" patternUnits="userSpaceOnUse"><rect width="40" height="64" fill="#F6EFE4"/><rect y="20" width="40" height="9" fill="#EBD3C1"/><rect y="44" width="40" height="5" fill="#E2C2A6"/></pattern>
+ <pattern id="strata2" width="40" height="52" patternUnits="userSpaceOnUse"><rect width="40" height="52" fill="#EFE4D4"/><rect y="16" width="40" height="7" fill="#E6CDB9"/><rect y="36" width="40" height="4" fill="#DDBB9E"/></pattern>
+ <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C86BE"/><stop offset="1" stop-color="#5AB0DD"/></linearGradient>
+ <linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#7A5A3A" stop-opacity=".22"/></linearGradient>
+ </defs>
+ <!-- sea + Aktau -->
+ <rect x="-200" y="600" width="1600" height="60" fill="url(#sea)"/>
+ <g id="city"></g>
+ <!-- distant ground strip -->
+ <rect x="1300" y="626" width="5600" height="30" fill="#E3C493"/>
+ <!-- Bozzhyra mesa and fangs -->
+ <rect x="1600" y="400" width="1600" height="260" fill="url(#strata2)" clip-path="url(#cMesa)"/>
+ <rect x="2200" y="200" width="340" height="460" fill="url(#strata)" clip-path="url(#cF1)"/>
+ <rect x="2200" y="200" width="340" height="460" fill="url(#shade)" clip-path="url(#cF1)"/>
+ <rect x="2500" y="240" width="260" height="420" fill="url(#strata)" clip-path="url(#cF2)"/>
+ <rect x="2500" y="240" width="260" height="420" fill="url(#shade)" clip-path="url(#cF2)"/>
+ <!-- Tuzbair white wall -->
+ <rect x="2880" y="490" width="760" height="170" fill="#F8F5EF" clip-path="url(#cTuz)"/>
+ <g clip-path="url(#cTuz)" stroke="#E4DACB" stroke-width="10" fill="none"><path d="M3010 530 L3000 640M3120 520 L3135 640M3240 520 L3225 640M3360 505 L3380 640M3480 525 L3470 640"/></g>
+ <!-- Beket-Ata cliff, entrances and dome -->
+ <rect x="3700" y="380" width="840" height="280" fill="url(#strata2)" clip-path="url(#cBek)"/>
+ <g fill="#5B4632"><path d="M3960 600 v-46 a24 24 0 0 1 48 0 v46Z"/><path d="M4060 600 v-56 a28 28 0 0 1 56 0 v56Z"/><path d="M4170 600 v-42 a21 21 0 0 1 42 0 v42Z"/></g>
+ <g><rect x="4058" y="364" width="62" height="34" fill="#FBF8F2"/><path d="M4054 366 a35 30 0 0 1 70 0Z" fill="#FBF8F2"/><rect x="4086" y="318" width="4" height="22" fill="#C9A86A"/><circle cx="4088" cy="316" r="5" fill="#C9A86A"/></g>
+ <path d="M4020 600 L4060 560 L4110 552" stroke="#D6B38A" stroke-width="6" fill="none"/>
+ <g id="labels" class="lbl"></g>
+</svg></div>
+
+<!-- near layer: ground, road, sor -->
+<div class="layer wide" id="near"><svg width="7000" height="1080"><defs>
+ <linearGradient id="gnd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E7C892"/><stop offset="1" stop-color="#D2A467"/></linearGradient>
+ <linearGradient id="sorDry" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F1ECE2" stop-opacity="0"/><stop offset=".08" stop-color="#F1ECE2"/><stop offset=".92" stop-color="#F1ECE2"/><stop offset="1" stop-color="#F1ECE2" stop-opacity="0"/></linearGradient>
+ <linearGradient id="sorWet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E5E4C" stop-opacity="0"/><stop offset=".08" stop-color="#6E5E4C"/><stop offset=".92" stop-color="#6E5E4C"/><stop offset="1" stop-color="#6E5E4C" stop-opacity="0"/></linearGradient>
+ <clipPath id="cSor"><path d="M3360 650 C3300 760 3260 900 3120 1080 L4760 1080 C4620 930 4520 780 4440 650 Z"/></clipPath>
+ <pattern id="cracks" width="120" height="70" patternUnits="userSpaceOnUse"><path d="M0 35 L30 20 L70 28 L120 15 M30 20 L40 0 M70 28 L80 70 M10 70 L0 35" stroke="#DCD3C4" stroke-width="2.5" fill="none"/></pattern>
+ </defs>
+ <rect x="0" y="640" width="7000" height="440" fill="url(#gnd)"/>
+ <g id="shrubs" fill="#B99358"></g>
+ <path d="M3360 650 C3300 760 3260 900 3120 1080 L4760 1080 C4620 930 4520 780 4440 650 Z" fill="#F1ECE2"/>
+ <rect x="3100" y="650" width="1700" height="430" fill="url(#cracks)" id="crk" clip-path="url(#cSor)"/>
+ <path d="M3360 650 C3300 760 3260 900 3120 1080 L4760 1080 C4620 930 4520 780 4440 650 Z" fill="#6E5E4C" id="sorwet" opacity="0"/>
+ <g id="puddles" opacity="0" fill="#9AA3AB" clip-path="url(#cSor)"></g>
+ <path d="M-100 905 C 900 890 1800 915 2800 900 S 4700 905 7000 900" stroke="#C99A5E" stroke-width="54" fill="none" opacity=".55"/>
+ <path d="M-100 905 C 900 890 1800 915 2800 900 S 4700 905 7000 900" stroke="#EBD3A6" stroke-width="2" stroke-dasharray="30 26" fill="none" opacity=".7"/>
+</svg></div>
+
+<div class="layer" id="carL"><svg width="1920" height="1080">
+ <g id="car">
+  <g id="mud" fill="#5A4633" opacity="0"></g>
+  <path d="M-120 -64 L-112 -104 Q-108 -116 -94 -116 L40 -116 Q58 -116 70 -102 L100 -70 L122 -64 Q132 -62 132 -50 L132 -24 L-128 -24 L-128 -54 Q-128 -64 -120 -64Z" fill="#F5F4F0" stroke="#2B2B2E" stroke-width="3"/>
+  <path d="M-98 -106 L-60 -106 L-60 -70 L-104 -70Z M-48 -106 L12 -106 L12 -70 L-48 -70Z M24 -106 L44 -106 Q54 -106 62 -96 L84 -70 L24 -70Z" fill="#33414F"/>
+  <rect x="-100" y="-126" width="140" height="8" rx="3" fill="#2B2B2E"/>
+  <rect x="112" y="-52" width="18" height="10" rx="3" fill="#FFCB4A"/>
+  <g id="w1" transform="translate(-74 -22)"><circle r="30" fill="#232326"/><circle r="13" fill="#B7B7BC"/><path d="M0 -13 V13 M-13 0 H13" stroke="#5A5A60" stroke-width="4"/></g>
+  <g id="w2" transform="translate(78 -22)"><circle r="30" fill="#232326"/><circle r="13" fill="#B7B7BC"/><path d="M0 -13 V13 M-13 0 H13" stroke="#5A5A60" stroke-width="4"/></g>
+ </g>
+</svg></div>
+
+<div class="layer" id="clouds"><svg width="1920" height="1080"><g id="cl" fill="#3E4652"></g></svg></div>
+<canvas class="layer" id="rain" width="1920" height="1080"></canvas>
+<div class="layer" id="flash" style="background:#fff;opacity:0"></div>
+<div class="layer" id="boltL"><svg width="1920" height="1080"><path id="bolt" d="M1320 0 L1270 160 L1320 170 L1240 360 L1300 370 L1210 560" stroke="#F4F7FF" stroke-width="7" fill="none" stroke-linejoin="round" opacity="0"/></svg></div>
+<div class="layer" id="dusk" style="background:#0B0F1A;opacity:0"></div>
+<div id="net" style="opacity:0"><svg width="34" height="26" viewBox="0 0 34 26"><g fill="#8E8E93"><rect x="0" y="18" width="6" height="8" rx="1.5"/><rect x="9" y="13" width="6" height="13" rx="1.5"/><rect x="18" y="7" width="6" height="19" rx="1.5"/><rect x="27" y="1" width="6" height="25" rx="1.5"/></g><path d="M2 2 L32 24" stroke="#FF453A" stroke-width="3.5" stroke-linecap="round"/></svg>Нет сети</div>
+<div id="cap"></div>
+<div class="layer" id="end" style="opacity:0">
+ <div class="logo"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20c0-4 4-4.5 6-6.5S13 9 9.5 8 7 4 12 4h5"/><circle cx="18" cy="4" r="1.2"/><circle cx="6" cy="20" r="1.2"/></svg></div>
+ <h1>SafeTrip Mangystau</h1>
+ <p>Риск поездки, его причина и что сделать до выезда.<br>Работает без интернета.</p>
+ <div class="chips"><span>Маршрут и риск</span><span>Помощник с источниками</span><span>SOS для <b>112</b></span></div>
+ <small>Казахский · русский · английский</small>
+</div>
+<div class="layer" id="black" style="background:#000;opacity:1"></div>
+
+<script>
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, a, parent) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); parent && parent.append(e); return e; };
+// deterministic random
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+
+// Aktau: blocks of flats along the shore, a lighthouse on a roof
+const city = document.getElementById("city");
+let x = 420;
+while (x < 1320) {
+  const w = 60 + rnd() * 70, hgt = 70 + rnd() * 110, c = ["#ECE6DB", "#DCD4C7", "#E6DED1"][Math.floor(rnd() * 3)];
+  el("rect", { x, y: 640 - hgt, width: w, height: hgt, fill: c }, city);
+  for (let wy = 640 - hgt + 12; wy < 630; wy += 16) el("rect", { x: x + 8, y: wy, width: w - 16, height: 5, fill: "#B9B2A6", opacity: .55 }, city);
+  x += w + 6 + rnd() * 18;
+}
+el("rect", { x: 860, y: 450, width: 110, height: 190, fill: "#E9E2D6" }, city);
+for (let wy = 462; wy < 630; wy += 16) el("rect", { x: 868, y: wy, width: 94, height: 5, fill: "#B9B2A6", opacity: .55 }, city);
+el("rect", { x: 902, y: 392, width: 26, height: 58, fill: "#fff" }, city);
+el("rect", { x: 902, y: 408, width: 26, height: 12, fill: "#D9443A" }, city);
+el("rect", { x: 898, y: 382, width: 34, height: 12, fill: "#D9443A" }, city);
+el("rect", { x: 906, y: 368, width: 18, height: 16, fill: "#FFE08A" }, city);
+
+const labels = document.getElementById("labels");
+const LB = [["Актау", 915, 330], ["Бозжыра", 2384, 180], ["Сор Тузбаир", 3260, 470], ["Бекет‑Ата", 4088, 280]];
+const lbG = LB.map(([n, lx, ly]) => {
+  const g = el("g", { transform: `translate(${lx} ${ly})` }, labels);
+  const tw = n.length * 17 + 44;
+  el("rect", { x: -tw / 2, y: -50, width: tw, height: 50, rx: 25, fill: "#fff" }, g);
+  el("path", { d: "M-10 0 L0 12 L10 0Z", fill: "#fff" }, g);
+  const tx = el("text", { x: 0, y: -15, "text-anchor": "middle", fill: "#1c1c1e" }, g); tx.textContent = n;
+  return g;
+});
+
+const shrubs = document.getElementById("shrubs");
+for (let i = 0; i < 260; i++) { const sx = rnd() * 7000; if (sx > 3150 && sx < 4650) continue; const sy = 660 + rnd() * 400; el("ellipse", { cx: sx, cy: sy, rx: 6 + rnd() * 12 * (sy / 700), ry: 3 + rnd() * 5 * (sy / 700), opacity: .5 + rnd() * .4 }, shrubs); }
+const pud = document.getElementById("puddles");
+for (let i = 0; i < 26; i++) el("ellipse", { cx: 3350 + rnd() * 1100, cy: 680 + rnd() * 380, rx: 40 + rnd() * 110, ry: 4 + rnd() * 9, opacity: .35 + rnd() * .35 }, pud);
+const cl = document.getElementById("cl");
+const CL = [];
+for (let i = 0; i < 9; i++) { const g = el("g", {}, cl); const cx = i * 240 - 80, cy = 40 + rnd() * 120; for (let k = 0; k < 5; k++) el("ellipse", { cx: cx + k * 60 - 120, cy: cy + (k % 2) * 30, rx: 140 + rnd() * 80, ry: 70 + rnd() * 40, fill: k % 2 ? "#4A525E" : "#3A414C" }, g); CL.push(g); }
+const mud = document.getElementById("mud");
+const MUD = []; for (let i = 0; i < 18; i++) MUD.push([rnd(), rnd(), rnd()]);
+const drops = []; for (let i = 0; i < 520; i++) drops.push([rnd() * 2300 - 200, rnd() * 1200, .6 + rnd() * .6]);
+
+const $ = (id) => document.getElementById(id);
+const clamp = (v) => Math.max(0, Math.min(1, v));
+const ramp = (t, a, b) => clamp((t - a) / (b - a));
+const io = (k) => k < .5 ? 2 * k * k : 1 - (-2 * k + 2) ** 2 / 2;
+const eo = (k) => 1 - (1 - k) ** 3;
+const CAPS = [
+  [0.7, 4.1, "Поездка по Мангистау: Актау, Бозжыра, соры, Бекет‑Ата."],
+  [4.3, 7.5, "Солнце, ровная дорога, всё идёт по плану."],
+  [8.0, 10.9, "Но погода в степи меняется за час."],
+  [11.1, 13.5, "После дождя сор превращается в грязь. Машина встала."],
+  [13.7, 16.0, "Связи нет. А темнеет раньше, чем думали."],
+];
+const ctx = $("rain").getContext("2d");
+
+window.render = (t) => {
+  const cam = t < 7.6 ? 2900 * io(ramp(t, .3, 7.6)) : 2900 + 250 * eo(ramp(t, 7.6, 12));
+  $("near").style.transform = `translateX(${-cam}px)`;
+  $("far").style.transform = `translateX(${-cam * .8}px)`;
+  const s = io(ramp(t, 7.3, 10)), r = ramp(t, 8.8, 10.4), w = ramp(t, 10, 12.2), dusk = ramp(t, 13.4, 16);
+  $("skyst").setAttribute("opacity", s);
+  $("sun").setAttribute("transform", `translate(0 ${s * 160})`); $("sun").setAttribute("opacity", 1 - s);
+  const filt = `brightness(${1 - .4 * s - .12 * dusk}) saturate(${1 - .45 * s})`;
+  for (const id of ["far", "near", "carL"]) $(id).style.filter = filt;
+  $("sorwet").setAttribute("opacity", w * .92); $("crk").setAttribute("opacity", 1 - w); $("puddles").setAttribute("opacity", w);
+  lbG.forEach((g) => g.setAttribute("opacity", 1 - s));
+  // clouds roll in
+  CL.forEach((g, i) => g.setAttribute("transform", `translate(${(1 - s) * (i % 2 ? 400 : -400) + t * 8} ${(1 - s) * -360})`));
+  $("clouds").style.opacity = s;
+  // car
+  const carW = t < 7.6 ? cam + 820 : 3720 + 340 * eo(ramp(t, 7.6, 12));
+  const stuck = ramp(t, 11.4, 12.4), spin = t > 11.8 && t < 14.8 ? (t - 11.8) * 900 : (t >= 14.8 ? 2700 : 0);
+  const rot = carW / (2 * Math.PI * 30) * 360 + spin;
+  const bob = t < 7.6 ? Math.sin(t * 9) * 1.5 : 0;
+  $("car").setAttribute("transform", `translate(${carW - cam} ${886 + bob + stuck * 16}) rotate(${-3 * stuck})`);
+  $("w1").setAttribute("transform", `translate(-74 -22) rotate(${rot})`); $("w2").setAttribute("transform", `translate(78 -22) rotate(${rot})`);
+  // mud thrown by spinning wheels
+  mud.innerHTML = "";
+  if (t > 11.8 && t < 15) {
+    MUD.forEach(([a, b, c], i) => { const ph = ((t * 2.2 + a) % 1); const wx = i % 2 ? -74 : 78; el("circle", { cx: wx - 30 - ph * (60 + b * 80), cy: -20 - Math.sin(ph * Math.PI) * (40 + c * 50), r: 4 + c * 6, opacity: 1 - ph }, mud); });
+    mud.setAttribute("opacity", 1);
+  }
+  // rain
+  ctx.clearRect(0, 0, 1920, 1080);
+  if (r > 0) {
+    ctx.strokeStyle = `rgba(210,220,235,${.55 * r})`; ctx.lineWidth = 2; ctx.beginPath();
+    for (const [dx, dy, sp] of drops) { const y = (dy + t * 1700 * sp) % 1200 - 60; const xx = dx - y * .18; ctx.moveTo(xx, y); ctx.lineTo(xx - 9, y + 46); }
+    ctx.stroke();
+  }
+  // lightning
+  const f1 = Math.max(0, 1 - Math.abs(t - 10.25) / .18), f2 = Math.max(0, 1 - Math.abs(t - 12.9) / .22);
+  $("flash").style.opacity = .6 * Math.max(f1, f2);
+  $("bolt").setAttribute("opacity", (t > 10.2 && t < 10.36) || (t > 12.86 && t < 13.05) ? 1 : 0);
+  $("bolt").setAttribute("transform", t > 12 ? "translate(-640 0)" : "");
+  $("dusk").style.opacity = .28 * dusk;
+  $("net").style.opacity = ramp(t, 13.7, 14.1) * (1 - ramp(t, 15.7, 16));
+  // caption
+  const c = CAPS.find(([a, b]) => t >= a && t < b);
+  $("cap").textContent = c ? c[2] : ""; $("cap").style.opacity = c ? Math.min(ramp(t, c[0], c[0] + .25), 1 - ramp(t, c[1] - .25, c[1])) : 0;
+  $("end").style.opacity = io(ramp(t, 15.9, 16.8));
+  $("black").style.opacity = Math.max(1 - ramp(t, 0, .6), ramp(t, 23.3, 24));
+};
+window.render(3);
+</script>
+</body></html>
