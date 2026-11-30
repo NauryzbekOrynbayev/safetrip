@@ -16,3 +16,7 @@ Frames are assembled into an H.264 MP4 with ffmpeg (concat demuxer with the real
 ## Вступление (24 с)
 
 `intro/intro.html`: нарисованные сцены (Актау, Бозжыра, сор Тузбаир, Бекет‑Ата), солнце и затем гроза. Кадры строит `intro/render.js` (функция `render(t)`, 30 кадров/с). Склейка: `ffmpeg -framerate 30 -i frames/%05d.jpg intro.mp4`, затем concat с демо. Всё нарисовано в коде, чужие видео и картинки не используются.
+
+## Мобильная версия (без терминала)
+
+`mobile/record_m.js` записывает приложение в рамке телефона 375×648 (`mobile/stage.html`), подписи справа. Запуск: сервер `python -m safetrip serve --port 8080`, затем `node mobile/record_m.js`. Все запросы вне приложения блокируются и считаются (в записи 0).
