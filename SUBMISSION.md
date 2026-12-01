@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| Репозиторий, финальный коммит | https://github.com/NauryzbekOrynbayev/safetrip, ветка `main`; коммит сборки пакета: _обновляется вместе с пакетом_ |
+| Репозиторий, финальный коммит | https://github.com/NauryzbekOrynbayev/safetrip, ветка `main`; пакет собран из коммита [`5a84790`](https://github.com/NauryzbekOrynbayev/safetrip/commit/5a847901843ded977801d607c5ba0ba1fe148a1b); следующий коммит меняет только `SUBMISSION.md` |
 | Команда | Nauryzbek Orynbayev, +7 775 342 9983 |
 | Офлайн-пакет | `safetrip-offline.tar.gz` (Docker-образ `safetrip:1.0`, `docker load < safetrip-offline.tar.gz`) — ссылка: _будет добавлена_ |
-| Размер пакета | 2 906 438 842 байт (сжатый образ целиком, вместе с Python и библиотеками) |
+| Размер пакета | 2 906 448 124 байт (сжатый образ целиком, вместе с Python и библиотеками) |
 | Данные и модели в распакованном виде | 2 822 688 157 байт: модели 2 818 471 072 + `data/` 4 217 085 (лимит 4 000 000 000) |
-| Демо-видео | https://youtu.be/Br1t4w-zCJ8 — 2:17, 1920×1080, приложение на экране телефона 390×844. Записано автоматически: `tools/demo_video/mobile/record_m.js` (Playwright против локального сервера, все внешние запросы блокируются, в записи их 0); вступление нарисовано в коде (`tools/demo_video/intro/`) |
-| SHA-256 | `501f00ac92b08327b6eb3b8f7c00bad720fc2b087e0d6b155a21ee50374c61ad` |
+| Демо-видео | https://youtu.be/Br1t4w-zCJ8 |
+| SHA-256 | `8162adc22e3149e54833e724d04a888ac878cec1f37a6c05f534ad8bdfe77bca` |
 
 Проверка после скачивания:
 
