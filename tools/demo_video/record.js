@@ -116,7 +116,7 @@ const OVERLAY = () => {
   await click('#lang-menu button >> nth=0', { after: 1600 });
   await cap('Интерфейс на казахском, русском и английском.'); await wait(3000);
   if (await p.locator('#page-back').isVisible().catch(() => false)) await click('#page-back', { after: 1200 });
-  await cap('SafeTrip Mangystau: уровень, причина и мера за 30 секунд. github.com/NauryzbekOrynbayev/safetrip'); await wait(4500);
+  await cap('SafeTrip Mangystau: уровень, причина и мера за 30 секунд. github.com/NauryzbekOrynbayev/safetrip-mangystau'); await wait(4500);
   await cdp.send('Page.stopScreencast'); await wait(300);
   fs.writeFileSync('/tmp/claude-0/vid/frames.json', JSON.stringify({ meta, end: Date.now() / 1000 }));
   log(`frames ${n}, blocked outside requests: ${outside}`);

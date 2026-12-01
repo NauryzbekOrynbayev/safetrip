@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Репозиторий, финальный коммит | https://github.com/NauryzbekOrynbayev/safetrip, ветка `main`; код и пакет собраны из коммита [`d20636b`](https://github.com/NauryzbekOrynbayev/safetrip/commit/d20636b09549e8c43573adf47a3365a313268137); более поздние коммиты меняют только `SUBMISSION.md` и скрипты записи видео в `tools/demo_video/` |
+| Репозиторий, финальный коммит | https://github.com/NauryzbekOrynbayev/safetrip-mangystau, ветка `main`; код и пакет собраны из коммита [`d20636b`](https://github.com/NauryzbekOrynbayev/safetrip-mangystau/commit/d20636b09549e8c43573adf47a3365a313268137); более поздние коммиты меняют только `SUBMISSION.md` и скрипты записи видео в `tools/demo_video/` |
 | Офлайн-пакет | `safetrip-offline.tar.gz` (Docker-образ `safetrip:1.0`, `docker load < safetrip-offline.tar.gz`) — ссылка: _будет добавлена_ |
 | Размер пакета | 2 906 438 842 байт (сжатый образ целиком, вместе с Python и библиотеками) |
 | Данные и модели в распакованном виде | 2 822 688 157 байт: модели 2 818 471 072 + `data/` 4 217 085 (лимит 4 000 000 000) |
