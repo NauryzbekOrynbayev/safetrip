@@ -101,7 +101,7 @@ const T0 = Date.now(); const log = (m) => console.log(((Date.now() - T0) / 1000)
   await tap('#lang-btn', 700);
   await tap('#lang-menu button >> nth=0', 1500);
   await cap('Языки', 'Интерфейс на казахском, русском и английском.', ''); await wait(3000); await snap('kk');
-  await cap('SafeTrip Mangystau', 'Уровень риска, причина и мера за 30 секунд.', 'Без интернета. github.com/NauryzbekOrynbayev/safetrip-mangystau'); await wait(4500); await snap('end');
+  await cap('SafeTrip Mangystau', 'Уровень риска, причина и мера за 30 секунд.', 'Без интернета. github.com/NauryzbekOrynbayev/safetrip'); await wait(4500); await snap('end');
   if (!SHOTS) { await cdp.send('Page.stopScreencast'); await wait(300); fs.writeFileSync(DIR + '/frames.json', JSON.stringify({ meta, end: Date.now() / 1000 })); }
   log(`frames ${n}, blocked ${outside}, errs ${JSON.stringify(errs)}`);
   await b.close();
